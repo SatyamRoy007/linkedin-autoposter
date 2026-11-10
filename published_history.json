@@ -11,5 +11,13 @@
     "topic": "Managing by Surveillance vs Managing by Outcomes",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7525805109616902144\"}"
+  },
+  {
+    "id": "post_m_002",
+    "published_at": "2026-11-10T19:28:41.937794",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The 4 SRE Golden Signals Google Uses",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7526002916151926784\"}"
   }
 ]

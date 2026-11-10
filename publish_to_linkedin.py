@@ -30,8 +30,10 @@ def log(msg):
         pass
 
 def load_credentials():
-    access_token = os.environ.get("LINKEDIN_ACCESS_TOKEN")
-    person_urn = os.environ.get("LINKEDIN_PERSON_URN") or DEFAULT_PERSON_URN
+    env_token = (os.environ.get("LINKEDIN_ACCESS_TOKEN") or "").strip()
+    person_urn = (os.environ.get("LINKEDIN_PERSON_URN") or "").strip() or DEFAULT_PERSON_URN
+    access_token = env_token or None
+
     if not access_token and os.path.exists(CREDS_FILE):
         try:
             with open(CREDS_FILE, "r", encoding="utf-8") as f:
@@ -40,6 +42,7 @@ def load_credentials():
                 person_urn = creds.get("person_urn") or DEFAULT_PERSON_URN
         except Exception as e:
             log(f"Warning reading credentials.json: {e}")
+            
     return access_token, person_urn
 
 def load_history():
@@ -127,7 +130,7 @@ def main():
         return
 
     if not access_token:
-        log("[ERROR] Missing LINKEDIN_ACCESS_TOKEN.")
+        log("[ERROR] Missing LINKEDIN_ACCESS_TOKEN or credentials.json.")
         sys.exit(1)
 
     log(f"Publishing to LinkedIn as {person_urn}...")

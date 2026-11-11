@@ -21,3 +21,25 @@ Which metric in your production system triggers the most on-call wakeups?
 [2026-11-10 19:28:41] --------------------------------------------------
 [2026-11-10 19:28:41] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-10 19:28:41] ✅ Post successfully published live on LinkedIn!
+[2026-11-11 11:23:22] ============================================================
+[2026-11-11 11:23:22] Target Post ID: post_e_002 | Day 2 | Evening (Workplace Narrative & Lessons)
+[2026-11-11 11:23:22] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-11 11:23:22] Topic: The Myth of the 'Rockstar Developer'
+[2026-11-11 11:23:22] --------------------------------------------------
+[2026-11-11 11:23:22] A developer who writes 1,000 lines of complex code a day but refuses to document it is not an asset.
+They are a single point of failure.
+
+Why high-performing tech organizations avoid lone-wolf rockstars:
+
+• Code readability > Code cleverness: Code is read 10x more often than it is written.
+• Velocity is a team sport: A senior engineer who elevates 5 juniors creates 5x more business value than one genius working in isolation.
+• Zero hero culture: If keeping production alive requires one specific person working 14-hour days, your engineering processes are broken.
+
+Value team multipliers over solitary heroes.
+
+Would you rather hire a brilliant individual or a collaborative team player?
+
+#Teamwork #SoftwareEngineering #WorkplaceCulture #Hiring
+[2026-11-11 11:23:22] --------------------------------------------------
+[2026-11-11 11:23:22] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-11 11:23:23] ✅ Post successfully published live on LinkedIn!

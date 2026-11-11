@@ -43,3 +43,26 @@ Would you rather hire a brilliant individual or a collaborative team player?
 [2026-11-11 11:23:22] --------------------------------------------------
 [2026-11-11 11:23:22] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-11 11:23:23] ✅ Post successfully published live on LinkedIn!
+[2026-11-11 19:24:31] ============================================================
+[2026-11-11 19:24:31] Target Post ID: post_m_003 | Day 3 | Morning (Visual / Practical Framework)
+[2026-11-11 19:24:31] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-11 19:24:31] Topic: Production RAG is 80% Data Chunking, 20% Model
+[2026-11-11 19:24:31] --------------------------------------------------
+[2026-11-11 19:24:31] Stop blaming the LLM for hallucinating.
+Your vector retrieval is feeding it dirty context.
+
+Here is how to optimize RAG chunking for enterprise search:
+
+1. Small-to-Big Chunking: Embed small 200-token sentences for precise vector match, but pass the parent 1000-token paragraph to the LLM.
+2. Semantic Chunking: Split by heading and section hierarchy, not arbitrary character counts.
+3. Hybrid Search: Always combine dense vector search with sparse keyword search (BM25) to catch exact acronyms and part numbers.
+4. Re-Ranking: Pass the top 20 retrieved chunks through a cross-encoder model to return the true top 3.
+
+Garbage context in = confident hallucination out.
+
+Are you using pure vector search or hybrid search in your AI pipelines?
+
+#ArtificialIntelligence #MachineLearning #DataEngineering #AI
+[2026-11-11 19:24:31] --------------------------------------------------
+[2026-11-11 19:24:31] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-11 19:24:31] ✅ Post successfully published live on LinkedIn!

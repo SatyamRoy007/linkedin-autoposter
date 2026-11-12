@@ -43,5 +43,13 @@
     "topic": "How to Disagree with Your Manager Without Getting Fired",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7526610786765692929\"}"
+  },
+  {
+    "id": "post_m_004",
+    "published_at": "2026-11-12T19:41:21.563229",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How Technical Founders Fail Discovery Calls",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7526730877175992320\"}"
   }
 ]

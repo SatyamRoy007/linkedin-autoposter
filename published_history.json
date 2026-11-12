@@ -35,5 +35,13 @@
     "topic": "Production RAG is 80% Data Chunking, 20% Model",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7526364254015479808\"}"
+  },
+  {
+    "id": "post_e_003",
+    "published_at": "2026-11-12T11:44:09.851196",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Disagree with Your Manager Without Getting Fired",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7526610786765692929\"}"
   }
 ]

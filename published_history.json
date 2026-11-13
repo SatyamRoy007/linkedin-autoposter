@@ -51,5 +51,13 @@
     "topic": "How Technical Founders Fail Discovery Calls",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7526730877175992320\"}"
+  },
+  {
+    "id": "post_e_004",
+    "published_at": "2026-11-13T11:26:52.059909",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "We Spent 3 Months Building What a Spreadsheet Could Do",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7526968821656723456\"}"
   }
 ]

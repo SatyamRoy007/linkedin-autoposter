@@ -59,5 +59,13 @@
     "topic": "We Spent 3 Months Building What a Spreadsheet Could Do",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7526968821656723456\"}"
+  },
+  {
+    "id": "post_m_005",
+    "published_at": "2026-11-13T19:23:28.204752",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The SaaS Unit Economics Cheat Sheet",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7527088763009851392\"}"
   }
 ]

@@ -141,3 +141,24 @@ Have you ever over-engineered a solution before validating user demand?
 [2026-11-13 11:26:51] --------------------------------------------------
 [2026-11-13 11:26:51] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-13 11:26:52] ✅ Post successfully published live on LinkedIn!
+[2026-11-13 19:23:27] ============================================================
+[2026-11-13 19:23:27] Target Post ID: post_m_005 | Day 5 | Morning (Visual / Practical Framework)
+[2026-11-13 19:23:27] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-13 19:23:27] Topic: The SaaS Unit Economics Cheat Sheet
+[2026-11-13 19:23:27] --------------------------------------------------
+[2026-11-13 19:23:27] A SaaS company doing $5M ARR can be 3 months from bankruptcy.
+Here is how investors evaluate true SaaS health:
+
+The 4 non-negotiable health benchmarks:
+
+1. CAC Payback Period: Target <12 months. If it takes 24 months to break even on sales spend, growth burns cash faster than it earns.
+2. Magic Number: Net New ARR / Previous Quarter Sales & Marketing spend. (>1.0 = Highly efficient, pump more capital).
+3. Net Revenue Retention (NRR): Target >115%. If existing customers don't expand their spend, your churn bucket is leaking.
+4. Gross Margin: Target >80% for pure software. High AWS/OpenAI costs eating margin is the silent killer of AI startups.
+
+Which financial metric does your executive team scrutinize most?
+
+#Finance #Startups #MBA #Strategy #SaaS
+[2026-11-13 19:23:27] --------------------------------------------------
+[2026-11-13 19:23:27] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-13 19:23:28] ✅ Post successfully published live on LinkedIn!

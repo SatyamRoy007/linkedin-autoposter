@@ -75,5 +75,13 @@
     "topic": "How to Counter 'We Don't Have the Budget for That'",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7527322037640491008\"}"
+  },
+  {
+    "id": "post_m_006",
+    "published_at": "2026-11-14T17:48:00.037106",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Docker Multi-Stage Build Optimization",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7527427123171733505\"}"
   }
 ]

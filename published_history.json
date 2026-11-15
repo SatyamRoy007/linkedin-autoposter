@@ -83,5 +83,13 @@
     "topic": "Docker Multi-Stage Build Optimization",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7527427123171733505\"}"
+  },
+  {
+    "id": "post_e_006",
+    "published_at": "2026-11-15T11:25:20.249768",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Friday Afternoon Outage",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7527693212459692032\"}"
   }
 ]

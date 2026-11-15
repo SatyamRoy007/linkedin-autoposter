@@ -231,3 +231,26 @@ What is the most memorable production incident you have experienced?
 [2026-11-15 11:25:19] --------------------------------------------------
 [2026-11-15 11:25:19] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-15 11:25:20] ✅ Post successfully published live on LinkedIn!
+[2026-11-15 18:38:02] ============================================================
+[2026-11-15 18:38:02] Target Post ID: post_m_007 | Day 7 | Morning (Visual / Practical Framework)
+[2026-11-15 18:38:02] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-15 18:38:02] Topic: Idempotency Keys in Payment APIs
+[2026-11-15 18:38:02] --------------------------------------------------
+[2026-11-15 18:38:02] When a user double-clicks 'Pay Now' on spotty 4G, who pays the price?
+Without idempotency keys, you charge them twice.
+
+How Stripe and top fintechs design zero-duplicate payment systems:
+
+1. Client Header: Client sends a unique `Idempotency-Key: <UUID>` with the POST request.
+2. Redis Atomic Lock: Before initiating charge, check Redis with `SET key status NX EX 120`. If key exists, reject duplicate in flight.
+3. Process & Cache: Once payment gateway confirms, store the full response payload under that idempotency key.
+4. Graceful Replay: If client retries due to timeout, immediately return the cached response with HTTP 200 without charging again.
+
+Never assume network reliability. Design for duplicate requests by default.
+
+How does your architecture handle duplicate webhook deliveries?
+
+#Fintech #SystemDesign #SoftwareEngineering #Architecture
+[2026-11-15 18:38:02] --------------------------------------------------
+[2026-11-15 18:38:02] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-15 18:38:04] ✅ Post successfully published live on LinkedIn!

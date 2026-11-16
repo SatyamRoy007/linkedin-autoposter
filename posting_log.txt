@@ -254,3 +254,24 @@ How does your architecture handle duplicate webhook deliveries?
 [2026-11-15 18:38:02] --------------------------------------------------
 [2026-11-15 18:38:02] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-15 18:38:04] ✅ Post successfully published live on LinkedIn!
+[2026-11-16 11:57:06] ============================================================
+[2026-11-16 11:57:06] Target Post ID: post_e_007 | Day 7 | Evening (Workplace Narrative & Lessons)
+[2026-11-16 11:57:06] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-16 11:57:06] Topic: Why High Performers Get Trapped in Dead-End Roles
+[2026-11-16 11:57:06] --------------------------------------------------
+[2026-11-16 11:57:06] The biggest career trap: Being so indispensable at your current job that leadership cannot afford to promote you.
+
+Here is how high performers break the cycle:
+
+1. Automate and delegate your daily operational tasks. If a project collapses the moment you take a 1-week vacation, you are trapped in execution.
+2. Train your replacement: Mentor mid-level engineers to take over your PR reviews and ticket grooming.
+3. Step into strategic leadership: Start solving cross-functional problems between product, engineering, and sales that nobody owns.
+
+You don't get promoted by doing your current job 120% better. You get promoted by already performing the responsibilities of the next level.
+
+Have you ever felt 'too indispensable' to be promoted? How did you pivot?
+
+#CareerGrowth #Mentorship #Leadership #ProfessionalDevelopment
+[2026-11-16 11:57:06] --------------------------------------------------
+[2026-11-16 11:57:06] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-16 11:57:06] ✅ Post successfully published live on LinkedIn!

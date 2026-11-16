@@ -99,5 +99,13 @@
     "topic": "Idempotency Keys in Payment APIs",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7527802111053488128\"}"
+  },
+  {
+    "id": "post_e_007",
+    "published_at": "2026-11-16T11:57:06.817474",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why High Performers Get Trapped in Dead-End Roles",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7528063597399400448\"}"
   }
 ]

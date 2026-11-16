@@ -275,3 +275,25 @@ Have you ever felt 'too indispensable' to be promoted? How did you pivot?
 [2026-11-16 11:57:06] --------------------------------------------------
 [2026-11-16 11:57:06] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-16 11:57:06] ✅ Post successfully published live on LinkedIn!
+[2026-11-16 21:46:48] ============================================================
+[2026-11-16 21:46:48] Target Post ID: post_m_008 | Day 8 | Morning (Visual / Practical Framework)
+[2026-11-16 21:46:48] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-16 21:46:48] Topic: The Difference Between Senior and Staff Engineers
+[2026-11-16 21:46:48] --------------------------------------------------
+[2026-11-16 21:46:48] Senior engineers write great code for complex features.
+Staff engineers write the architectural proposals that delete 5,000 lines of code.
+
+The 3 core differences:
+
+• Scope: Senior owns a subsystem. Staff owns cross-team technical alignment and multi-quarter tech roadmaps.
+• Leverage: Senior unblocks their sprint. Staff builds internal developer platforms that unblock 40 engineers at once.
+• Communication: Senior explains HOW to implement. Staff explains WHY the business should invest capital here to executives.
+
+You don't get promoted to Staff by writing 2x more PRs. You get promoted by multiplying the velocity of everyone around you.
+
+What skill do you think is hardest when transitioning from Senior to Staff?
+
+#CareerGrowth #Engineering #Leadership #Management
+[2026-11-16 21:46:48] --------------------------------------------------
+[2026-11-16 21:46:48] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-16 21:46:49] ✅ Post successfully published live on LinkedIn!

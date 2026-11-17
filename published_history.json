@@ -115,5 +115,13 @@
     "topic": "The Difference Between Senior and Staff Engineers",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7528212001676738561\"}"
+  },
+  {
+    "id": "post_e_008",
+    "published_at": "2026-11-17T12:21:16.527627",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Boring Technology is Your Greatest Advantage",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7528432066368008193\"}"
   }
 ]

@@ -139,5 +139,13 @@
     "topic": "Micromanagement is a Lack of Context, Not Competence (Productivity Secrets - Part 2)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7528791216268910593\"}"
+  },
+  {
+    "id": "post_m_010",
+    "published_at": "2026-11-18T20:11:05.258865",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "PostgreSQL Connection Pooling Secrets",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7528912685976023041\"}"
   }
 ]

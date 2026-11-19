@@ -155,5 +155,13 @@
     "topic": "The Myth of the 'Rockstar Developer' (Startup Survival Guide - Part 2)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7529152029781450752\"}"
+  },
+  {
+    "id": "post_m_011",
+    "published_at": "2026-11-19T20:14:11.535954",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "RAG vs Fine-Tuning: The Decision Matrix",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7529275854527582208\"}"
   }
 ]

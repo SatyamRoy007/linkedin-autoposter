@@ -147,5 +147,13 @@
     "topic": "PostgreSQL Connection Pooling Secrets",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7528912685976023041\"}"
+  },
+  {
+    "id": "post_e_010",
+    "published_at": "2026-11-19T12:02:09.147742",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Myth of the 'Rockstar Developer' (Startup Survival Guide - Part 2)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7529152029781450752\"}"
   }
 ]

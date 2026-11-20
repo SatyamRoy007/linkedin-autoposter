@@ -163,5 +163,13 @@
     "topic": "RAG vs Fine-Tuning: The Decision Matrix",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7529275854527582208\"}"
+  },
+  {
+    "id": "post_e_011",
+    "published_at": "2026-11-20T19:46:36.075254",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Disagree with Your Manager Without Getting Fired (Engineering Culture - Part 2)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7529631299016220673\"}"
   }
 ]

@@ -430,3 +430,25 @@ Which approach has given your team better accuracy: RAG or fine-tuning?
 [2026-11-19 20:14:10] --------------------------------------------------
 [2026-11-19 20:14:10] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-19 20:14:11] ✅ Post successfully published live on LinkedIn!
+[2026-11-20 19:46:35] ============================================================
+[2026-11-20 19:46:35] Target Post ID: post_e_011 | Day 11 | Evening (Workplace Narrative & Lessons)
+[2026-11-20 19:46:35] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-20 19:46:35] Topic: How to Disagree with Your Manager Without Getting Fired (Engineering Culture - Part 2)
+[2026-11-20 19:46:35] --------------------------------------------------
+[2026-11-20 19:46:35] Saying 'That architecture is wrong' in front of executive leadership makes people defensive.
+Here is how senior engineers influence technical direction with diplomacy:
+
+Use the 3-step alignment framework:
+
+1. Validate the objective first: 'I completely agree that our top priority this quarter is cutting page load times by 50%.'
+2. Frame alternatives around trade-offs, not flaws: 'If we rebuild in framework X, we gain speed but incur a 4-week migration delay. If we optimize caching on our existing stack, we hit 80% of the target by next week with zero downtime.'
+3. Commit once decided: Once leadership makes the final call, commit 100% to making it succeed.
+
+Influence is built on shared goals and respected trade-offs, not confrontation.
+
+How do you handle strong technical disagreements with leadership?
+
+#Communication #Leadership #Management #CareerGrowth
+[2026-11-20 19:46:35] --------------------------------------------------
+[2026-11-20 19:46:35] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-20 19:46:36] ✅ Post successfully published live on LinkedIn!

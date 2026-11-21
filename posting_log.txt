@@ -452,3 +452,25 @@ How do you handle strong technical disagreements with leadership?
 [2026-11-20 19:46:35] --------------------------------------------------
 [2026-11-20 19:46:35] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-20 19:46:36] ✅ Post successfully published live on LinkedIn!
+[2026-11-21 11:38:38] ============================================================
+[2026-11-21 11:38:38] Target Post ID: post_m_012 | Day 12 | Morning (Visual / Practical Framework)
+[2026-11-21 11:38:38] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-21 11:38:38] Topic: Why 'Build It and They Will Come' is a Lie
+[2026-11-21 11:38:38] --------------------------------------------------
+[2026-11-21 11:38:38] The tech landscape is littered with pristine codebases that made zero revenue.
+Distribution is not an afterthought; it is the entire game.
+
+The 3-stage distribution playbook for developer tools:
+
+1. Solve a painful micro-problem: Don't build an entire cloud platform. Build a CLI that solves one frustrating task in 5 seconds.
+2. Open Source the engine: Gain developer trust with an MIT/Apache-2.0 core before pitching enterprise features.
+3. Create content around the pain point: Write engineering post-mortems and visual explainers that educate engineers on the failure mode your tool solves.
+
+First-time founders focus on product. Second-time founders focus on distribution.
+
+What was your biggest lesson launching a product to developers?
+
+#Startups #Entrepreneurship #Growth #SoftwareEngineering
+[2026-11-21 11:38:38] --------------------------------------------------
+[2026-11-21 11:38:38] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-21 11:38:40] ✅ Post successfully published live on LinkedIn!

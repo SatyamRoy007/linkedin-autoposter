@@ -171,5 +171,13 @@
     "topic": "How to Disagree with Your Manager Without Getting Fired (Engineering Culture - Part 2)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7529631299016220673\"}"
+  },
+  {
+    "id": "post_m_012",
+    "published_at": "2026-11-21T11:38:40.123561",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why 'Build It and They Will Come' is a Lie",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7529870892781363200\"}"
   }
 ]

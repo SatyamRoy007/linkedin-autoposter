@@ -187,5 +187,13 @@
     "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Hiring & Mentorship - Part 2)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7529980028839682048\"}"
+  },
+  {
+    "id": "post_m_013",
+    "published_at": "2026-11-22T11:52:23.435465",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Cut CI/CD Pipeline Times by 70%",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7530236734979149824\"}"
   }
 ]

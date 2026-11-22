@@ -522,3 +522,25 @@ How long does your team's pull request CI build take today?
 [2026-11-22 11:52:22] --------------------------------------------------
 [2026-11-22 11:52:22] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-22 11:52:23] ✅ Post successfully published live on LinkedIn!
+[2026-11-22 19:13:55] ============================================================
+[2026-11-22 19:13:55] Target Post ID: post_e_013 | Day 13 | Evening (Workplace Narrative & Lessons)
+[2026-11-22 19:13:55] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-22 19:13:55] Topic: How to Counter 'We Don't Have the Budget for That' (Career Pivot Lessons - Part 2)
+[2026-11-22 19:13:55] --------------------------------------------------
+[2026-11-22 19:13:55] When negotiating an offer or a raise, hearing 'We don't have budget' is not the end of the conversation.
+It is where the real negotiation begins.
+
+How to reframe compensation discussions:
+
+1. Expand beyond base salary: If base salary has rigid HR band constraints, negotiate sign-on bonuses, equity grants, home-office stipends, or accelerated review cycles.
+2. Tie requests to business ROI: Don't say 'Cost of living increased'; say 'Over the past 6 months, my system redesign saved $120k in cloud infrastructure and boosted checkout uptime.'
+3. Get future criteria in writing: 'If the budget is locked today, what specific targets must I hit over the next 6 months to trigger this compensation band?'
+
+Make it easy for your manager to advocate for you with finance.
+
+What is the single most effective negotiation tactic you have used?
+
+#Negotiation #CareerAdvice #Salary #PersonalFinance
+[2026-11-22 19:13:55] --------------------------------------------------
+[2026-11-22 19:13:55] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-22 19:13:56] ✅ Post successfully published live on LinkedIn!

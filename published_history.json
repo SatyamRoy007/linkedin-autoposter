@@ -195,5 +195,13 @@
     "topic": "How to Cut CI/CD Pipeline Times by 70%",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7530236734979149824\"}"
+  },
+  {
+    "id": "post_e_013",
+    "published_at": "2026-11-22T19:13:56.221147",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Counter 'We Don't Have the Budget for That' (Career Pivot Lessons - Part 2)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7530347855195209728\"}"
   }
 ]

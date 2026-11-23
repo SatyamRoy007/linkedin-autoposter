@@ -211,5 +211,13 @@
     "topic": "Kafka Partitioning Done Right",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7530624242686595073\"}"
+  },
+  {
+    "id": "post_e_014",
+    "published_at": "2026-11-23T23:36:26.524222",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Friday Afternoon Outage (Burnout Prevention - Part 2)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7530776304976330752\"}"
   }
 ]

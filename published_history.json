@@ -219,5 +219,13 @@
     "topic": "The Friday Afternoon Outage (Burnout Prevention - Part 2)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7530776304976330752\"}"
+  },
+  {
+    "id": "post_m_015",
+    "published_at": "2026-11-24T14:10:41.797990",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Zero Trust Network Access (ZTNA) vs Legacy VPN",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7530996317356044288\"}"
   }
 ]

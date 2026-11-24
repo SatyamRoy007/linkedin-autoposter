@@ -227,5 +227,13 @@
     "topic": "Zero Trust Network Access (ZTNA) vs Legacy VPN",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7530996317356044288\"}"
+  },
+  {
+    "id": "post_e_015",
+    "published_at": "2026-11-24T22:05:59.716515",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why High Performers Get Trapped in Dead-End Roles (Workplace Red Flags - Part 2)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7531115931159400449\"}"
   }
 ]

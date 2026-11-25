@@ -243,5 +243,13 @@
     "topic": "Database Indexing Secrets (Security Hardening - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7531346880887255040\"}"
+  },
+  {
+    "id": "post_e_016",
+    "published_at": "2026-11-25T21:22:00.702055",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Boring Technology is Your Greatest Advantage (Negotiation Strategy - Part 2)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7531467249560281088\"}"
   }
 ]

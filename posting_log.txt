@@ -634,3 +634,26 @@ Have you ever felt 'too indispensable' to be promoted? How did you pivot?
 [2026-11-24 22:05:59] --------------------------------------------------
 [2026-11-24 22:05:59] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-24 22:05:59] ✅ Post successfully published live on LinkedIn!
+[2026-11-25 13:23:41] ============================================================
+[2026-11-25 13:23:41] Target Post ID: post_m_016 | Day 16 | Morning (Visual / Practical Framework)
+[2026-11-25 13:23:41] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-25 13:23:41] Topic: Database Indexing Secrets (Security Hardening - Part 2)
+[2026-11-25 13:23:41] --------------------------------------------------
+[2026-11-25 13:23:41] Adding an index to every column does not make your database faster.
+It makes your writes crawl.
+
+Here is how senior database architects actually design indexes:
+
+1. B-Tree for equality and range queries (`WHERE age > 25`).
+2. Composite Indexes: Order matters strictly. Put high-cardinality equality columns first, range columns last.
+3. Covering Index: Include SELECT columns in the index itself (`INCLUDE` clause) to bypass table lookups entirely.
+4. Avoid indexing low-cardinality boolean columns (e.g. `is_active`) unless using Partial Indexes (`WHERE is_active = true`).
+
+A bad index consumes RAM and locks tables. A precise index turns 5-second queries into 4ms lookups.
+
+What is the biggest database indexing mistake you have seen in production?
+
+#Database #SystemDesign #SoftwareEngineering #PostgreSQL
+[2026-11-25 13:23:41] --------------------------------------------------
+[2026-11-25 13:23:41] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-25 13:23:42] ✅ Post successfully published live on LinkedIn!

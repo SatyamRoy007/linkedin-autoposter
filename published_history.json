@@ -251,5 +251,13 @@
     "topic": "Boring Technology is Your Greatest Advantage (Negotiation Strategy - Part 2)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7531467249560281088\"}"
+  },
+  {
+    "id": "post_m_017",
+    "published_at": "2026-11-26T13:02:08.646317",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The 4 SRE Golden Signals Google Uses (Performance Optimization - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7531703841529171968\"}"
   }
 ]

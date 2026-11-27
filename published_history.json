@@ -275,5 +275,13 @@
     "topic": "Production RAG is 80% Data Chunking, 20% Model (Cost Reduction Blueprint - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7532065646071914496\"}"
+  },
+  {
+    "id": "post_e_018",
+    "published_at": "2026-11-27T20:52:41.439353",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Myth of the 'Rockstar Developer' (Corporate Alignment - Part 3)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7532184646080630785\"}"
   }
 ]

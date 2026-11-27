@@ -267,5 +267,13 @@
     "topic": "Micromanagement is a Lack of Context, Not Competence (Senior Engineer Mindset - Part 3)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7531826269613821952\"}"
+  },
+  {
+    "id": "post_m_018",
+    "published_at": "2026-11-27T12:59:49.369171",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Production RAG is 80% Data Chunking, 20% Model (Cost Reduction Blueprint - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7532065646071914496\"}"
   }
 ]

@@ -770,3 +770,29 @@ Would you rather hire a brilliant individual or a collaborative team player?
 [2026-11-27 20:52:40] --------------------------------------------------
 [2026-11-27 20:52:40] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-27 20:52:41] ✅ Post successfully published live on LinkedIn!
+[2026-11-28 12:12:31] ============================================================
+[2026-11-28 12:12:31] Target Post ID: post_m_019 | Day 19 | Morning (Visual / Practical Framework)
+[2026-11-28 12:12:31] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-28 12:12:31] Topic: How Technical Founders Fail Discovery Calls (Scaling Bottlenecks - Part 2)
+[2026-11-28 12:12:31] --------------------------------------------------
+[2026-11-28 12:12:31] The biggest rookie mistake in B2B enterprise sales:
+Opening the pitch deck and doing a product demo in the first 10 minutes.
+
+Top enterprise sales engineers spend 80% of the first call doing discovery:
+
+• Don't ask: 'Do you want an automated deployment pipeline?'
+• Ask: 'What happens to customer SLAs when your current release pipeline stalls on a Thursday night?'
+
+• Don't pitch features; uncover business impact:
+1. Who in the executive suite loses sleep over this downtime?
+2. What does this latency cost in lost conversions per quarter?
+3. What budget has already been allocated to fix this this fiscal year?
+
+People don't buy software features. They buy insurance against business failure.
+
+What is your #1 discovery question when speaking to potential B2B buyers?
+
+#Sales #B2B #Startups #Entrepreneurship
+[2026-11-28 12:12:31] --------------------------------------------------
+[2026-11-28 12:12:31] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-28 12:12:31] ✅ Post successfully published live on LinkedIn!

@@ -283,5 +283,13 @@
     "topic": "The Myth of the 'Rockstar Developer' (Corporate Alignment - Part 3)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7532184646080630785\"}"
+  },
+  {
+    "id": "post_m_019",
+    "published_at": "2026-11-28T12:12:31.608207",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How Technical Founders Fail Discovery Calls (Scaling Bottlenecks - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7532416131471519744\"}"
   }
 ]

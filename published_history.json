@@ -299,5 +299,13 @@
     "topic": "How to Disagree with Your Manager Without Getting Fired (Managing Stakeholders - Part 3)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7532529573662683136\"}"
+  },
+  {
+    "id": "post_m_020",
+    "published_at": "2026-11-29T12:26:13.409967",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The SaaS Unit Economics Cheat Sheet (Failure Modes & Prevention - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7532781965570183168\"}"
   }
 ]

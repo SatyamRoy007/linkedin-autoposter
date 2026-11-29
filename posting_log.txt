@@ -839,3 +839,30 @@ Which financial metric does your executive team scrutinize most?
 [2026-11-29 12:26:12] --------------------------------------------------
 [2026-11-29 12:26:12] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-29 12:26:13] ✅ Post successfully published live on LinkedIn!
+[2026-11-29 20:08:28] ============================================================
+[2026-11-29 20:08:28] Target Post ID: post_e_020 | Day 20 | Evening (Workplace Narrative & Lessons)
+[2026-11-29 20:08:28] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-29 20:08:28] Topic: We Spent 3 Months Building What a Spreadsheet Could Do (Leadership Dilemmas - Part 3)
+[2026-11-29 20:08:28] --------------------------------------------------
+[2026-11-29 20:08:28] Early in my career, our startup spent an entire quarter building an automated billing workflow.
+Custom React UI, automated Stripe webhooks, role-based permissions.
+
+After launch? Only 4 customers used it.
+
+Our founder sat us down and delivered the hardest lesson of my career:
+
+'Our account manager could have handled all 4 customers manually in Google Sheets in 10 minutes a week.'
+
+Before you write code:
+• Do things that don't scale first.
+• Validate manual demand with real customers before writing automation.
+• Code is expensive to build and 10x more expensive to maintain.
+
+The most elegant code in the world is the code you never had to write.
+
+Have you ever over-engineered a solution before validating user demand?
+
+#ProductManagement #Startups #SoftwareEngineering #Entrepreneurship
+[2026-11-29 20:08:28] --------------------------------------------------
+[2026-11-29 20:08:28] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-29 20:08:28] ✅ Post successfully published live on LinkedIn!

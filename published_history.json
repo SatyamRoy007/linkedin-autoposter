@@ -315,5 +315,13 @@
     "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Leadership Dilemmas - Part 3)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7532898296818900992\"}"
+  },
+  {
+    "id": "post_m_021",
+    "published_at": "2026-11-30T14:16:59.094921",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Docker Multi-Stage Build Optimization (API Design Best Practices - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7533172225189834752\"}"
   }
 ]

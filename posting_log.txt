@@ -866,3 +866,24 @@ Have you ever over-engineered a solution before validating user demand?
 [2026-11-29 20:08:28] --------------------------------------------------
 [2026-11-29 20:08:28] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-29 20:08:28] ✅ Post successfully published live on LinkedIn!
+[2026-11-30 14:16:57] ============================================================
+[2026-11-30 14:16:57] Target Post ID: post_m_021 | Day 21 | Morning (Visual / Practical Framework)
+[2026-11-30 14:16:57] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-11-30 14:16:57] Topic: Docker Multi-Stage Build Optimization (API Design Best Practices - Part 2)
+[2026-11-30 14:16:57] --------------------------------------------------
+[2026-11-30 14:16:57] Shipping a 1.8GB Docker image to production is not just slow.
+It is a massive security attack surface.
+
+How to shrink your Docker images by 90% in 5 minutes:
+
+1. Use Multi-Stage Builds: Build binaries in a heavy builder stage, copy only the compiled output into a lean runtime stage.
+2. Use Alpine or Distroless: Never run production containers on Ubuntu full images. Distroless images have no shell, making remote code execution near-impossible.
+3. Leverage Layer Caching: Copy `package.json` / `requirements.txt` before your source code so package installs cache.
+4. Clean Cache in the Same RUN Layer: Run `apt-get clean && rm -rf /var/lib/apt/lists/*` in the exact same layer as installation.
+
+What is the smallest production container image size you have achieved?
+
+#Docker #DevOps #Kubernetes #Cybersecurity
+[2026-11-30 14:16:57] --------------------------------------------------
+[2026-11-30 14:16:57] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-11-30 14:16:59] ✅ Post successfully published live on LinkedIn!

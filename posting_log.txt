@@ -909,3 +909,26 @@ What is the single most effective negotiation tactic you have used?
 [2026-12-01 01:28:05] --------------------------------------------------
 [2026-12-01 01:28:05] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-01 01:28:06] ✅ Post successfully published live on LinkedIn!
+[2026-12-01 21:51:54] ============================================================
+[2026-12-01 21:51:54] Target Post ID: post_m_022 | Day 22 | Morning (Visual / Practical Framework)
+[2026-12-01 21:51:54] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-01 21:51:54] Topic: Idempotency Keys in Payment APIs (Disaster Recovery Drill - Part 2)
+[2026-12-01 21:51:54] --------------------------------------------------
+[2026-12-01 21:51:54] When a user double-clicks 'Pay Now' on spotty 4G, who pays the price?
+Without idempotency keys, you charge them twice.
+
+How Stripe and top fintechs design zero-duplicate payment systems:
+
+1. Client Header: Client sends a unique `Idempotency-Key: <UUID>` with the POST request.
+2. Redis Atomic Lock: Before initiating charge, check Redis with `SET key status NX EX 120`. If key exists, reject duplicate in flight.
+3. Process & Cache: Once payment gateway confirms, store the full response payload under that idempotency key.
+4. Graceful Replay: If client retries due to timeout, immediately return the cached response with HTTP 200 without charging again.
+
+Never assume network reliability. Design for duplicate requests by default.
+
+How does your architecture handle duplicate webhook deliveries?
+
+#Fintech #SystemDesign #SoftwareEngineering #Architecture
+[2026-12-01 21:51:54] --------------------------------------------------
+[2026-12-01 21:51:54] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-01 21:51:55] ✅ Post successfully published live on LinkedIn!

@@ -323,5 +323,13 @@
     "topic": "Docker Multi-Stage Build Optimization (API Design Best Practices - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7533172225189834752\"}"
+  },
+  {
+    "id": "post_e_021",
+    "published_at": "2026-12-01T01:28:06.010238",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Counter 'We Don't Have the Budget for That' (Productivity Secrets - Part 3)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7533341118445359104\"}"
   }
 ]

@@ -887,3 +887,25 @@ What is the smallest production container image size you have achieved?
 [2026-11-30 14:16:57] --------------------------------------------------
 [2026-11-30 14:16:57] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-11-30 14:16:59] ✅ Post successfully published live on LinkedIn!
+[2026-12-01 01:28:05] ============================================================
+[2026-12-01 01:28:05] Target Post ID: post_e_021 | Day 21 | Evening (Workplace Narrative & Lessons)
+[2026-12-01 01:28:05] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-01 01:28:05] Topic: How to Counter 'We Don't Have the Budget for That' (Productivity Secrets - Part 3)
+[2026-12-01 01:28:05] --------------------------------------------------
+[2026-12-01 01:28:05] When negotiating an offer or a raise, hearing 'We don't have budget' is not the end of the conversation.
+It is where the real negotiation begins.
+
+How to reframe compensation discussions:
+
+1. Expand beyond base salary: If base salary has rigid HR band constraints, negotiate sign-on bonuses, equity grants, home-office stipends, or accelerated review cycles.
+2. Tie requests to business ROI: Don't say 'Cost of living increased'; say 'Over the past 6 months, my system redesign saved $120k in cloud infrastructure and boosted checkout uptime.'
+3. Get future criteria in writing: 'If the budget is locked today, what specific targets must I hit over the next 6 months to trigger this compensation band?'
+
+Make it easy for your manager to advocate for you with finance.
+
+What is the single most effective negotiation tactic you have used?
+
+#Negotiation #CareerAdvice #Salary #PersonalFinance
+[2026-12-01 01:28:05] --------------------------------------------------
+[2026-12-01 01:28:05] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-01 01:28:06] ✅ Post successfully published live on LinkedIn!

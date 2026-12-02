@@ -339,5 +339,13 @@
     "topic": "Idempotency Keys in Payment APIs (Disaster Recovery Drill - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7533649101897363456\"}"
+  },
+  {
+    "id": "post_e_022",
+    "published_at": "2026-12-02T10:25:56.518293",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Friday Afternoon Outage (Startup Survival Guide - Part 3)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7533838860087193602\"}"
   }
 ]

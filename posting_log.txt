@@ -932,3 +932,29 @@ How does your architecture handle duplicate webhook deliveries?
 [2026-12-01 21:51:54] --------------------------------------------------
 [2026-12-01 21:51:54] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-01 21:51:55] ✅ Post successfully published live on LinkedIn!
+[2026-12-02 10:25:55] ============================================================
+[2026-12-02 10:25:55] Target Post ID: post_e_022 | Day 22 | Evening (Workplace Narrative & Lessons)
+[2026-12-02 10:25:55] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-02 10:25:55] Topic: The Friday Afternoon Outage (Startup Survival Guide - Part 3)
+[2026-12-02 10:25:55] --------------------------------------------------
+[2026-12-02 10:25:55] At 4:45 PM on a Friday, an engineer bypassed code review to deploy a 'tiny 1-line CSS fix'.
+15 minutes later, production went dark across 3 continents.
+
+What happened next taught me everything about engineering culture:
+
+❌ Bad companies: Find who pressed merge, reprimand them in Slack, and create a culture of terror where nobody dares ship code.
+
+✅ Great companies: Run a blameless post-mortem.
+• Why did the CI pipeline allow a direct merge to main?
+• Why did staging not catch the syntax regression?
+• Why did automated canary rollback fail to trigger?
+
+People make mistakes. Fragile systems allow those mistakes to take down production.
+Fix the guardrails, not the blame.
+
+What is the most memorable production incident you have experienced?
+
+#DevOps #SoftwareEngineering #Leadership #WorkplaceCulture
+[2026-12-02 10:25:55] --------------------------------------------------
+[2026-12-02 10:25:55] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-02 10:25:56] ✅ Post successfully published live on LinkedIn!

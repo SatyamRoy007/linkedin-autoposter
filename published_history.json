@@ -355,5 +355,13 @@
     "topic": "The Difference Between Senior and Staff Engineers (SRE Playbook - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7534088790676574208\"}"
+  },
+  {
+    "id": "post_e_023",
+    "published_at": "2026-12-03T14:45:44.292575",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why High Performers Get Trapped in Dead-End Roles (Engineering Culture - Part 3)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7534266626674679810\"}"
   }
 ]

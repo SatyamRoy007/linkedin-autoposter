@@ -958,3 +958,25 @@ What is the most memorable production incident you have experienced?
 [2026-12-02 10:25:55] --------------------------------------------------
 [2026-12-02 10:25:55] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-02 10:25:56] ✅ Post successfully published live on LinkedIn!
+[2026-12-03 02:59:04] ============================================================
+[2026-12-03 02:59:04] Target Post ID: post_m_023 | Day 23 | Morning (Visual / Practical Framework)
+[2026-12-03 02:59:04] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-03 02:59:04] Topic: The Difference Between Senior and Staff Engineers (SRE Playbook - Part 2)
+[2026-12-03 02:59:04] --------------------------------------------------
+[2026-12-03 02:59:04] Senior engineers write great code for complex features.
+Staff engineers write the architectural proposals that delete 5,000 lines of code.
+
+The 3 core differences:
+
+• Scope: Senior owns a subsystem. Staff owns cross-team technical alignment and multi-quarter tech roadmaps.
+• Leverage: Senior unblocks their sprint. Staff builds internal developer platforms that unblock 40 engineers at once.
+• Communication: Senior explains HOW to implement. Staff explains WHY the business should invest capital here to executives.
+
+You don't get promoted to Staff by writing 2x more PRs. You get promoted by multiplying the velocity of everyone around you.
+
+What skill do you think is hardest when transitioning from Senior to Staff?
+
+#CareerGrowth #Engineering #Leadership #Management
+[2026-12-03 02:59:04] --------------------------------------------------
+[2026-12-03 02:59:04] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-03 02:59:04] ✅ Post successfully published live on LinkedIn!

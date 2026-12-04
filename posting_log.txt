@@ -1001,3 +1001,26 @@ Have you ever felt 'too indispensable' to be promoted? How did you pivot?
 [2026-12-03 14:45:43] --------------------------------------------------
 [2026-12-03 14:45:43] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-03 14:45:44] ✅ Post successfully published live on LinkedIn!
+[2026-12-04 04:43:46] ============================================================
+[2026-12-04 04:43:46] Target Post ID: post_m_024 | Day 24 | Morning (Visual / Practical Framework)
+[2026-12-04 04:43:46] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-04 04:43:46] Topic: Broken Object Level Authorization (BOLA) (Clean Code Principles - Part 2)
+[2026-12-04 04:43:46] --------------------------------------------------
+[2026-12-04 04:43:46] The #1 API vulnerability in the OWASP Top 10 is not SQL injection.
+It is BOLA (Broken Object Level Authorization).
+
+Here is how simple it is to exploit:
+An attacker changes `GET /api/documents/1042` to `GET /api/documents/1043` in their browser console.
+If your backend checks 'Is this user logged in?' but forgets 'Does this user OWN document 1043?', you just leaked private data.
+
+The 3 rules to fix BOLA:
+1. Never trust IDs from URL parameters without scoping to `tenant_id` or `user_id`.
+2. Enforce authorization checks in the database query (`WHERE id = :id AND org_id = :current_org`).
+3. Use UUIDs instead of auto-incrementing sequential integers to prevent enumeration attacks.
+
+Does your team automate BOLA security scans in your pull request pipelines?
+
+#Cybersecurity #InfoSec #SoftwareEngineering #DevOps
+[2026-12-04 04:43:46] --------------------------------------------------
+[2026-12-04 04:43:46] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-04 04:43:47] ✅ Post successfully published live on LinkedIn!

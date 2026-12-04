@@ -363,5 +363,13 @@
     "topic": "Why High Performers Get Trapped in Dead-End Roles (Engineering Culture - Part 3)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7534266626674679810\"}"
+  },
+  {
+    "id": "post_m_024",
+    "published_at": "2026-12-04T04:43:47.494599",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Broken Object Level Authorization (BOLA) (Clean Code Principles - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7534477530595061760\"}"
   }
 ]

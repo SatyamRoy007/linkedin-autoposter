@@ -371,5 +371,13 @@
     "topic": "Broken Object Level Authorization (BOLA) (Clean Code Principles - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7534477530595061760\"}"
+  },
+  {
+    "id": "post_e_024",
+    "published_at": "2026-12-04T20:30:04.312263",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Boring Technology is Your Greatest Advantage (Hiring & Mentorship - Part 3)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7534715670186516480\"}"
   }
 ]

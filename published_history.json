@@ -387,5 +387,13 @@
     "topic": "PostgreSQL Connection Pooling Secrets (Production Checklist - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7534957307835838464\"}"
+  },
+  {
+    "id": "post_e_025",
+    "published_at": "2026-12-05T20:04:55.703152",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Micromanagement is a Lack of Context, Not Competence (Career Pivot Lessons - Part 4)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7535071729660870656\"}"
   }
 ]

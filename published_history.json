@@ -379,5 +379,13 @@
     "topic": "Boring Technology is Your Greatest Advantage (Hiring & Mentorship - Part 3)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7534715670186516480\"}"
+  },
+  {
+    "id": "post_m_025",
+    "published_at": "2026-12-05T12:30:15.203073",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "PostgreSQL Connection Pooling Secrets (Production Checklist - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7534957307835838464\"}"
   }
 ]

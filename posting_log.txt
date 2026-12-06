@@ -1091,3 +1091,24 @@ What is the best way you have found to handle a micromanaging boss?
 [2026-12-05 20:04:55] --------------------------------------------------
 [2026-12-05 20:04:55] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-05 20:04:55] ✅ Post successfully published live on LinkedIn!
+[2026-12-06 12:27:49] ============================================================
+[2026-12-06 12:27:49] Target Post ID: post_m_026 | Day 26 | Morning (Visual / Practical Framework)
+[2026-12-06 12:27:49] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-06 12:27:49] Topic: RAG vs Fine-Tuning: The Decision Matrix (Zero-Downtime Migration - Part 2)
+[2026-12-06 12:27:49] --------------------------------------------------
+[2026-12-06 12:27:49] Fine-tuning an LLM to learn your company documents is the most expensive mistake in AI today.
+Here is why:
+
+LLMs do not use weights for retrieval; they use weights for style, format, and tone.
+
+• Use RAG when: Your data changes frequently, you need exact source citations, or you have strict RBAC access controls per document.
+• Use Fine-Tuning when: You need the model to output strict niche syntax (SQL dialect, medical coding), emulate a brand voice, or compress massive system instructions into base weights.
+
+RAG gives the model knowledge. Fine-tuning teaches the model behavior. Never use fine-tuning as a search engine.
+
+Which approach has given your team better accuracy: RAG or fine-tuning?
+
+#ArtificialIntelligence #MachineLearning #GenerativeAI #Technology
+[2026-12-06 12:27:49] --------------------------------------------------
+[2026-12-06 12:27:49] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-06 12:27:49] ✅ Post successfully published live on LinkedIn!

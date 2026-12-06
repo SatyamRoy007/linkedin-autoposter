@@ -395,5 +395,13 @@
     "topic": "Micromanagement is a Lack of Context, Not Competence (Career Pivot Lessons - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7535071729660870656\"}"
+  },
+  {
+    "id": "post_m_026",
+    "published_at": "2026-12-06T12:27:49.614067",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "RAG vs Fine-Tuning: The Decision Matrix (Zero-Downtime Migration - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7535319084935114752\"}"
   }
 ]

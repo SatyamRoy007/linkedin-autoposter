@@ -411,5 +411,13 @@
     "topic": "The Myth of the 'Rockstar Developer' (Burnout Prevention - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7535433876714758144\"}"
+  },
+  {
+    "id": "post_m_027",
+    "published_at": "2026-12-07T14:04:09.609357",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why 'Build It and They Will Come' is a Lie (Architecture Teardown - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7535705713717940224\"}"
   }
 ]

@@ -419,5 +419,13 @@
     "topic": "Why 'Build It and They Will Come' is a Lie (Architecture Teardown - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7535705713717940224\"}"
+  },
+  {
+    "id": "post_e_027",
+    "published_at": "2026-12-08T01:35:19.779988",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Disagree with Your Manager Without Getting Fired (Workplace Red Flags - Part 4)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7535879653266378752\"}"
   }
 ]

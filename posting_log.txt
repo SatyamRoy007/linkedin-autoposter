@@ -1199,3 +1199,30 @@ How long does your team's pull request CI build take today?
 [2026-12-08 14:49:40] --------------------------------------------------
 [2026-12-08 14:49:40] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-08 14:49:41] ✅ Post successfully published live on LinkedIn!
+[2026-12-08 23:18:16] ============================================================
+[2026-12-08 23:18:16] Target Post ID: post_e_028 | Day 28 | Evening (Workplace Narrative & Lessons)
+[2026-12-08 23:18:16] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-08 23:18:16] Topic: We Spent 3 Months Building What a Spreadsheet Could Do (Negotiation Strategy - Part 4)
+[2026-12-08 23:18:16] --------------------------------------------------
+[2026-12-08 23:18:16] Early in my career, our startup spent an entire quarter building an automated billing workflow.
+Custom React UI, automated Stripe webhooks, role-based permissions.
+
+After launch? Only 4 customers used it.
+
+Our founder sat us down and delivered the hardest lesson of my career:
+
+'Our account manager could have handled all 4 customers manually in Google Sheets in 10 minutes a week.'
+
+Before you write code:
+• Do things that don't scale first.
+• Validate manual demand with real customers before writing automation.
+• Code is expensive to build and 10x more expensive to maintain.
+
+The most elegant code in the world is the code you never had to write.
+
+Have you ever over-engineered a solution before validating user demand?
+
+#ProductManagement #Startups #SoftwareEngineering #Entrepreneurship
+[2026-12-08 23:18:16] --------------------------------------------------
+[2026-12-08 23:18:16] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-08 23:18:16] ✅ Post successfully published live on LinkedIn!

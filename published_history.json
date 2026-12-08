@@ -427,5 +427,13 @@
     "topic": "How to Disagree with Your Manager Without Getting Fired (Workplace Red Flags - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7535879653266378752\"}"
+  },
+  {
+    "id": "post_m_028",
+    "published_at": "2026-12-08T14:49:41.228245",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Cut CI/CD Pipeline Times by 70% (Security Hardening - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7536079559385968640\"}"
   }
 ]

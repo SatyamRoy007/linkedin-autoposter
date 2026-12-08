@@ -28,10 +28,11 @@ jobs:
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
         run: |
           python publish_to_linkedin.py
+          python build_standalone_dashboard.py
 
       - name: Commit and Push Updated History
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add published_history.json posting_log.txt
+          git add published_history.json posting_log.txt dashboard.html
           git diff-index --quiet HEAD || (git commit -m "Auto-published scheduled LinkedIn post [skip ci]" && git pull --rebase origin main && git push origin main)

@@ -1226,3 +1226,24 @@ Have you ever over-engineered a solution before validating user demand?
 [2026-12-08 23:18:16] --------------------------------------------------
 [2026-12-08 23:18:16] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-08 23:18:16] ✅ Post successfully published live on LinkedIn!
+[2026-12-09 17:14:40] ============================================================
+[2026-12-09 17:14:40] Target Post ID: post_m_029 | Day 29 | Morning (Visual / Practical Framework)
+[2026-12-09 17:14:40] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-09 17:14:40] Topic: Kafka Partitioning Done Right (Performance Optimization - Part 2)
+[2026-12-09 17:14:40] --------------------------------------------------
+[2026-12-09 17:14:40] Buying a bigger Kafka cluster won't fix consumer lag if all your messages hit the same partition.
+Here is how Kafka partitioning works under high load:
+
+The fundamentals of message distribution:
+
+1. Partition Key: Kafka hashes the message key to assign a partition. If you pass `null`, it round-robins across all partitions.
+2. Hot Partitions: Never use low-cardinality keys like `country_code`—all US traffic will choke partition 0 while partition 5 sits idle.
+3. Consumer Scaling: You cannot have more active consumers in a group than total partitions. 10 consumers on 4 partitions means 6 sit idle.
+4. Ordering Guarantee: Kafka guarantees strict ordering ONLY within a single partition, never across the whole topic.
+
+What is your #1 rule when choosing a partition key in Kafka?
+
+#ApacheKafka #SystemDesign #BigData #EventDriven
+[2026-12-09 17:14:40] --------------------------------------------------
+[2026-12-09 17:14:40] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-09 17:14:40] ✅ Post successfully published live on LinkedIn!

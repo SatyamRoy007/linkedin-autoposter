@@ -443,5 +443,13 @@
     "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Negotiation Strategy - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7536207551990816768\"}"
+  },
+  {
+    "id": "post_m_029",
+    "published_at": "2026-12-09T17:14:40.560504",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Kafka Partitioning Done Right (Performance Optimization - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7536478436542935040\"}"
   }
 ]

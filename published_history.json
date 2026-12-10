@@ -459,5 +459,13 @@
     "topic": "How to Counter 'We Don't Have the Budget for That' (Senior Engineer Mindset - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7536620433706545153\"}"
+  },
+  {
+    "id": "post_m_030",
+    "published_at": "2026-12-10T18:48:27.209282",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Zero Trust Network Access (ZTNA) vs Legacy VPN (Cost Reduction Blueprint - Part 2)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7536864424217796608\"}"
   }
 ]

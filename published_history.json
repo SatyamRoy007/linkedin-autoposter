@@ -451,5 +451,13 @@
     "topic": "Kafka Partitioning Done Right (Performance Optimization - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7536478436542935040\"}"
+  },
+  {
+    "id": "post_e_029",
+    "published_at": "2026-12-10T02:38:55.409837",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Counter 'We Don't Have the Budget for That' (Senior Engineer Mindset - Part 4)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7536620433706545153\"}"
   }
 ]

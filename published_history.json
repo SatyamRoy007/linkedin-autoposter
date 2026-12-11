@@ -475,5 +475,13 @@
     "topic": "The Friday Afternoon Outage (Corporate Alignment - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7537026621149507584\"}"
+  },
+  {
+    "id": "post_m_031",
+    "published_at": "2026-12-11T19:59:55.987612",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Database Indexing Secrets (Scaling Bottlenecks - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7537244800593313792\"}"
   }
 ]

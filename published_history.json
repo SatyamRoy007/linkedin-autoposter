@@ -467,5 +467,13 @@
     "topic": "Zero Trust Network Access (ZTNA) vs Legacy VPN (Cost Reduction Blueprint - Part 2)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7536864424217796608\"}"
+  },
+  {
+    "id": "post_e_030",
+    "published_at": "2026-12-11T05:32:57.983179",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Friday Afternoon Outage (Corporate Alignment - Part 4)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7537026621149507584\"}"
   }
 ]

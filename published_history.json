@@ -491,5 +491,13 @@
     "topic": "Why High Performers Get Trapped in Dead-End Roles (Managing Stakeholders - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7537387956181917696\"}"
+  },
+  {
+    "id": "post_m_032",
+    "published_at": "2026-12-12T18:49:21.624180",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The 4 SRE Golden Signals Google Uses (Failure Modes & Prevention - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7537589428198830080\"}"
   }
 ]

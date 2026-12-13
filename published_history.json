@@ -507,5 +507,13 @@
     "topic": "Boring Technology is Your Greatest Advantage (Leadership Dilemmas - Part 4)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7537729163760304128\"}"
+  },
+  {
+    "id": "post_m_033",
+    "published_at": "2026-12-13T18:18:26.572172",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Production RAG is 80% Data Chunking, 20% Model (API Design Best Practices - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7537944035223552000\"}"
   }
 ]

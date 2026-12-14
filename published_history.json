@@ -523,5 +523,13 @@
     "topic": "Micromanagement is a Lack of Context, Not Competence (Productivity Secrets - Part 5)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7538083033388707840\"}"
+  },
+  {
+    "id": "post_m_034",
+    "published_at": "2026-12-14T19:56:35.564750",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How Technical Founders Fail Discovery Calls (Disaster Recovery Drill - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7538331123437694976\"}"
   }
 ]

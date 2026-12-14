@@ -515,5 +515,13 @@
     "topic": "Production RAG is 80% Data Chunking, 20% Model (API Design Best Practices - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7537944035223552000\"}"
+  },
+  {
+    "id": "post_e_033",
+    "published_at": "2026-12-14T03:30:46.330716",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Micromanagement is a Lack of Context, Not Competence (Productivity Secrets - Part 5)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7538083033388707840\"}"
   }
 ]

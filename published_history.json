@@ -531,5 +531,13 @@
     "topic": "How Technical Founders Fail Discovery Calls (Disaster Recovery Drill - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7538331123437694976\"}"
+  },
+  {
+    "id": "post_e_034",
+    "published_at": "2026-12-15T09:46:12.549159",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Myth of the 'Rockstar Developer' (Startup Survival Guide - Part 5)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7538539903115137024\"}"
   }
 ]

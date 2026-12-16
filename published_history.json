@@ -563,5 +563,13 @@
     "topic": "Docker Multi-Stage Build Optimization (Clean Code Principles - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7538977786821169152\"}"
+  },
+  {
+    "id": "post_e_036",
+    "published_at": "2026-12-16T20:53:50.407539",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Hiring & Mentorship - Part 5)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7539070305722499072\"}"
   }
 ]

@@ -555,5 +555,13 @@
     "topic": "How to Disagree with Your Manager Without Getting Fired (Engineering Culture - Part 5)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7538841046592663552\"}"
+  },
+  {
+    "id": "post_m_036",
+    "published_at": "2026-12-16T14:46:12.619230",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Docker Multi-Stage Build Optimization (Clean Code Principles - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7538977786821169152\"}"
   }
 ]

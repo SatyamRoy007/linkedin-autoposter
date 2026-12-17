@@ -571,5 +571,13 @@
     "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Hiring & Mentorship - Part 5)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7539070305722499072\"}"
+  },
+  {
+    "id": "post_m_037",
+    "published_at": "2026-12-17T10:24:19.083454",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Idempotency Keys in Payment APIs (Production Checklist - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7539274267817828352\"}"
   }
 ]

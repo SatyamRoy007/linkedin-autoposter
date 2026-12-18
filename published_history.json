@@ -595,5 +595,13 @@
     "topic": "The Difference Between Senior and Staff Engineers (Zero-Downtime Migration - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7539630194857447424\"}"
+  },
+  {
+    "id": "post_e_038",
+    "published_at": "2026-12-18T17:30:25.403928",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Friday Afternoon Outage (Burnout Prevention - Part 5)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7539743890246021122\"}"
   }
 ]

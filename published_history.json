@@ -611,5 +611,13 @@
     "topic": "Broken Object Level Authorization (BOLA) (Architecture Teardown - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7539986538961575937\"}"
+  },
+  {
+    "id": "post_e_039",
+    "published_at": "2026-12-19T16:44:04.155876",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why High Performers Get Trapped in Dead-End Roles (Workplace Red Flags - Part 5)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7540094612569468929\"}"
   }
 ]

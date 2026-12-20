@@ -627,5 +627,13 @@
     "topic": "PostgreSQL Connection Pooling Secrets (Security Hardening - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7540350683695255552\"}"
+  },
+  {
+    "id": "post_e_040",
+    "published_at": "2026-12-20T17:00:36.069529",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Boring Technology is Your Greatest Advantage (Negotiation Strategy - Part 5)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7540461161117356032\"}"
   }
 ]

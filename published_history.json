@@ -619,5 +619,13 @@
     "topic": "Why High Performers Get Trapped in Dead-End Roles (Workplace Red Flags - Part 5)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7540094612569468929\"}"
+  },
+  {
+    "id": "post_m_040",
+    "published_at": "2026-12-20T09:41:36.219550",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "PostgreSQL Connection Pooling Secrets (Security Hardening - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7540350683695255552\"}"
   }
 ]

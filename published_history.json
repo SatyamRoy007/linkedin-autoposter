@@ -659,5 +659,13 @@
     "topic": "Why 'Build It and They Will Come' is a Lie (Cost Reduction Blueprint - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7541090239985999872\"}"
+  },
+  {
+    "id": "post_e_042",
+    "published_at": "2026-12-22T18:56:47.614800",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Myth of the 'Rockstar Developer' (Corporate Alignment - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7541215177527181312\"}"
   }
 ]

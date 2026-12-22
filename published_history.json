@@ -651,5 +651,13 @@
     "topic": "Micromanagement is a Lack of Context, Not Competence (Senior Engineer Mindset - Part 6)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7540882607123722240\"}"
+  },
+  {
+    "id": "post_m_042",
+    "published_at": "2026-12-22T10:40:20.690156",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why 'Build It and They Will Come' is a Lie (Cost Reduction Blueprint - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7541090239985999872\"}"
   }
 ]

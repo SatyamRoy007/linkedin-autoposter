@@ -675,5 +675,13 @@
     "topic": "How to Cut CI/CD Pipeline Times by 70% (Scaling Bottlenecks - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7541453591535038464\"}"
+  },
+  {
+    "id": "post_e_043",
+    "published_at": "2026-12-23T18:49:05.831444",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Disagree with Your Manager Without Getting Fired (Managing Stakeholders - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7541575628228317184\"}"
   }
 ]

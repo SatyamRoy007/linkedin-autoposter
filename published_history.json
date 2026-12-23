@@ -667,5 +667,13 @@
     "topic": "The Myth of the 'Rockstar Developer' (Corporate Alignment - Part 6)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7541215177527181312\"}"
+  },
+  {
+    "id": "post_m_043",
+    "published_at": "2026-12-23T10:44:10.060632",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Cut CI/CD Pipeline Times by 70% (Scaling Bottlenecks - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7541453591535038464\"}"
   }
 ]

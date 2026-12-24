@@ -683,5 +683,13 @@
     "topic": "How to Disagree with Your Manager Without Getting Fired (Managing Stakeholders - Part 6)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7541575628228317184\"}"
+  },
+  {
+    "id": "post_m_044",
+    "published_at": "2026-12-24T10:51:03.400915",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Kafka Partitioning Done Right (Failure Modes & Prevention - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7541817713388580864\"}"
   }
 ]

@@ -691,5 +691,13 @@
     "topic": "Kafka Partitioning Done Right (Failure Modes & Prevention - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7541817713388580864\"}"
+  },
+  {
+    "id": "post_e_044",
+    "published_at": "2026-12-24T18:28:17.610409",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Leadership Dilemmas - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7541932780394344449\"}"
   }
 ]

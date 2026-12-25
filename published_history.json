@@ -707,5 +707,13 @@
     "topic": "Zero Trust Network Access (ZTNA) vs Legacy VPN (API Design Best Practices - Part 3)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7542182095046131712\"}"
+  },
+  {
+    "id": "post_e_045",
+    "published_at": "2026-12-25T18:30:16.543694",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "How to Counter 'We Don't Have the Budget for That' (Productivity Secrets - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7542295667390566400\"}"
   }
 ]

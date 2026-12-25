@@ -699,5 +699,13 @@
     "topic": "We Spent 3 Months Building What a Spreadsheet Could Do (Leadership Dilemmas - Part 6)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7541932780394344449\"}"
+  },
+  {
+    "id": "post_m_045",
+    "published_at": "2026-12-25T10:58:58.687499",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Zero Trust Network Access (ZTNA) vs Legacy VPN (API Design Best Practices - Part 3)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7542182095046131712\"}"
   }
 ]

@@ -723,5 +723,13 @@
     "topic": "Database Indexing Secrets (Disaster Recovery Drill - Part 4)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7542537470714982401\"}"
+  },
+  {
+    "id": "post_e_046",
+    "published_at": "2026-12-26T17:29:24.883193",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "The Friday Afternoon Outage (Startup Survival Guide - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7542642739247669249\"}"
   }
 ]

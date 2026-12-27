@@ -21,10 +21,11 @@ if os.path.exists(HISTORY_FILE):
 published_ids = {h.get("id") for h in history if h.get("id")}
 live_count = sum(1 for p in posts if p["id"] in published_ids)
 remaining_count = len(posts) - live_count
+total_days = max((p.get("day_number", 1) for p in posts), default=1)
 next_post = next((p for p in posts if p["id"] not in published_ids), None)
 
 next_run_label = f"Day {next_post['day_number']} ({next_post['time']})" if next_post else "Campaign Complete"
-next_topic_label = next_post["topic"] if next_post else "All 730 posts published"
+next_topic_label = next_post["topic"] if next_post else f"All {len(posts)} posts published"
 updated_at = datetime.now().strftime("%Y-%m-%d %H:%M")
 
 # Escape '</' so embedded JSON can never prematurely close <script>
@@ -35,7 +36,7 @@ html_content = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Akhil Roy | 1-Year LinkedIn Automation Hub ({len(posts)} Posts)</title>
+  <title>Akhil Roy | {total_days}-Day LinkedIn Automation Hub ({len(posts)} Posts)</title>
   <style>
     :root {{
       --primary: #0a66c2;
@@ -74,7 +75,7 @@ html_content = f"""<!DOCTYPE html>
     .post-card {{ background: var(--card-bg); border-radius: 10px; border: 1px solid var(--border); padding: 20px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }}
     .post-card.published {{ border-left: 6px solid var(--success); }}
     .post-card.queued {{ border-left: 6px solid var(--primary); }}
-    .card-header {{ display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; gap: 8px; }}
+    .card-header {{ display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; gap: 8px; }}
     .slot-pill {{ font-size: 12px; font-weight: bold; padding: 4px 10px; border-radius: 12px; display: inline-block; }}
     .slot-morning {{ background: #fff3e0; color: #e65100; }}
     .slot-evening {{ background: #e8eaf6; color: #283593; }}
@@ -82,6 +83,8 @@ html_content = f"""<!DOCTYPE html>
     .state-tag {{ font-size: 11px; font-weight: bold; padding: 3px 8px; border-radius: 8px; margin-top: 6px; display: inline-block; }}
     .state-live {{ background: #e8f5e9; color: var(--success); }}
     .state-queue {{ background: #e0f2fe; color: #0369a1; }}
+    .company-row {{ display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }}
+    .company-pill {{ font-size: 11px; background: #f1f5f9; color: #334155; border: 1px solid #cbd5e1; padding: 2px 8px; border-radius: 10px; font-weight: 600; }}
     .published-meta {{ font-size: 11px; color: var(--subtext); margin-top: 4px; }}
     .post-body {{ font-size: 14px; line-height: 1.5; white-space: pre-wrap; background: #fafafa; border: 1px solid #f0f0f0; border-radius: 8px; padding: 14px; max-height: 280px; overflow-y: auto; margin-bottom: 14px; color: #333; }}
     .card-footer {{ display: flex; gap: 8px; justify-content: flex-end; align-items: center; flex-wrap: wrap; }}
@@ -93,18 +96,18 @@ html_content = f"""<!DOCTYPE html>
   <header>
     <h1>
       <svg width="24" height="24" viewBox="0 0 24 24" fill="#0a66c2"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9h2.8v8.37h-2.8v-8.37M7.86 6.55a1.63 1.63 0 1 0 0 3.26 1.63 1.63 0 0 0 0-3.26Z"/></svg>
-      Akhil Roy | 1-Year LinkedIn Automation Hub (365 Days / {len(posts)} Posts)
+      Akhil Roy | {total_days}-Day LinkedIn Automation Hub ({len(posts)} Posts)
       <span class="status-badge">⚡ Cloud Auto-Posting Active</span>
       <span class="updated-badge">Updated: {updated_at}</span>
     </h1>
     <p style="color: var(--subtext); margin-top: 4px;">
-      Publishing autonomously via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (09:00 AM &amp; 05:30 PM IST).
+      Publishing autonomously via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (09:00 AM &amp; 05:30 PM IST) — with domain-matched company tags on all upcoming posts.
     </p>
 
     <div class="stats-grid">
       <div class="stat-card">
         <div class="num" id="totalPostsCount">{len(posts)}</div>
-        <div class="lbl">1-Year Total (365 Days)</div>
+        <div class="lbl">Total Posts ({total_days} Days)</div>
       </div>
       <div class="stat-card">
         <div class="num" id="livePostsCount" style="color: var(--success);">{live_count}</div>
@@ -112,7 +115,7 @@ html_content = f"""<!DOCTYPE html>
       </div>
       <div class="stat-card">
         <div class="num" id="remainingPostsCount">{remaining_count}</div>
-        <div class="lbl">Remaining in Auto-Queue</div>
+        <div class="lbl">Unique Company-Tagged Queue</div>
       </div>
       <div class="stat-card">
         <div class="num" style="color: #0369a1; font-size: 16px;">{next_run_label}</div>
@@ -122,17 +125,19 @@ html_content = f"""<!DOCTYPE html>
 
     <div class="controls">
       <span style="font-size: 13px; font-weight: bold; color: var(--subtext);">Filter:</span>
-      <button class="filter-btn active" data-filter="All" onclick="filterPosts('All')">All 365 Days ({len(posts)} Posts)</button>
+      <button class="filter-btn active" data-filter="All" onclick="filterPosts('All')">All {total_days} Days ({len(posts)} Posts)</button>
       <button class="filter-btn" data-filter="LIVE" onclick="filterPosts('LIVE')">✅ Live ({live_count})</button>
       <button class="filter-btn" data-filter="QUEUED" onclick="filterPosts('QUEUED')">⏳ Queued ({remaining_count})</button>
       <button class="filter-btn" data-filter="Morning" onclick="filterPosts('Morning')">🌅 Morning</button>
       <button class="filter-btn" data-filter="Evening" onclick="filterPosts('Evening')">🌇 Evening</button>
-      <button class="filter-btn" data-filter="Cloud &amp; SRE" onclick="filterPosts('Cloud &amp; SRE')">Cloud &amp; SRE</button>
-      <button class="filter-btn" data-filter="AI" onclick="filterPosts('AI')">AI &amp; RAG</button>
-      <button class="filter-btn" data-filter="System Design" onclick="filterPosts('System Design')">System Design</button>
-      <button class="filter-btn" data-filter="Sales" onclick="filterPosts('Sales')">Sales</button>
+      <button class="filter-btn" data-filter="AI" onclick="filterPosts('AI')">AI &amp; Agents</button>
+      <button class="filter-btn" data-filter="IT" onclick="filterPosts('IT')">IT &amp; Enterprise</button>
+      <button class="filter-btn" data-filter="Cloud" onclick="filterPosts('Cloud')">Cloud &amp; DevOps</button>
+      <button class="filter-btn" data-filter="Data" onclick="filterPosts('Data')">Data</button>
+      <button class="filter-btn" data-filter="Security" onclick="filterPosts('Security')">Cybersecurity</button>
+      <button class="filter-btn" data-filter="Sales" onclick="filterPosts('Sales')">Sales &amp; SaaS</button>
 
-      <input type="text" id="searchInput" class="search-input" placeholder="Search any topic, text, date..." oninput="searchPosts()" />
+      <input type="text" id="searchInput" class="search-input" placeholder="Search topic, company, date..." oninput="searchPosts()" />
 
       <select class="day-selector" id="dayJump" onchange="jumpToDay(this.value)">
         <option value="">Jump to Day...</option>
@@ -157,11 +162,15 @@ html_content = f"""<!DOCTYPE html>
 
     document.addEventListener("DOMContentLoaded", () => {{
       const daySelect = document.getElementById('dayJump');
-      const totalDays = Math.ceil(allPosts.length / 2);
+      const totalDays = {total_days};
+      const dayDateMap = new Map();
+      allPosts.forEach(p => {{
+        if (!dayDateMap.has(p.day_number)) dayDateMap.set(p.day_number, p.date);
+      }});
       for (let i = 1; i <= totalDays; i++) {{
         const opt = document.createElement('option');
         opt.value = i;
-        opt.textContent = `Day ${{i}} (${{allPosts[(i - 1) * 2]?.date || ''}})`;
+        opt.textContent = `Day ${{i}} (${{dayDateMap.get(i) || ''}})`;
         daySelect.appendChild(opt);
       }}
 
@@ -202,6 +211,10 @@ html_content = f"""<!DOCTYPE html>
         const encodedText = encodeURIComponent(p.full_text);
         const shareUrn = extractShareUrn(record);
         const publishedTime = record ? formatPublishedAt(record.published_at) : '';
+        const companies = Array.isArray(p.tagged_companies) ? p.tagged_companies : [];
+        const companyPills = companies.length
+          ? `<div class="company-row">${{companies.map(c => `<span class="company-pill">🏢 ${{escapeHtml(c)}}</span>`).join('')}}</div>`
+          : '';
         const actionButton = shareUrn
           ? `<a class="btn btn-live btn-sm" href="https://www.linkedin.com/feed/update/${{encodeURIComponent(shareUrn)}}/" target="_blank">🔗 View Live Post</a>`
           : `<a class="btn btn-sm" href="https://www.linkedin.com/feed/?shareActive=true&text=${{encodedText}}" target="_blank">${{isLive ? '👀 Composer' : '🚀 Post Now'}}</a>`;
@@ -220,7 +233,8 @@ html_content = f"""<!DOCTYPE html>
                 </div>
                 <strong style="font-size: 13px; color: var(--primary); background: #eef3f8; padding: 2px 8px; border-radius: 6px; white-space: nowrap;">Day ${{p.day_number}}</strong>
               </div>
-              <h3 style="font-size: 16px; margin: 8px 0 10px 0;">${{escapeHtml(p.topic)}}</h3>
+              <h3 style="font-size: 16px; margin: 8px 0 8px 0;">${{escapeHtml(p.topic)}}</h3>
+              ${{companyPills}}
               <div class="post-body">${{escapeHtml(p.full_text)}}</div>
             </div>
             <div class="card-footer">
@@ -284,7 +298,12 @@ html_content = f"""<!DOCTYPE html>
       }} else if (currentFilter === 'Morning' || currentFilter === 'Evening') {{
         filtered = filtered.filter(p => p.slot.includes(currentFilter));
       }} else if (currentFilter !== 'All') {{
-        filtered = filtered.filter(p => (p.pillar || '').includes(currentFilter));
+        const cf = currentFilter.toLowerCase();
+        filtered = filtered.filter(p =>
+          (p.pillar || '').toLowerCase().includes(cf) ||
+          (p.hashtags || '').toLowerCase().includes(cf) ||
+          (p.tagged_companies || []).some(c => c.toLowerCase().includes(cf))
+        );
       }}
 
       if (q) {{
@@ -292,7 +311,8 @@ html_content = f"""<!DOCTYPE html>
           p.topic.toLowerCase().includes(q) ||
           p.full_text.toLowerCase().includes(q) ||
           p.date.includes(q) ||
-          (p.pillar || '').toLowerCase().includes(q)
+          (p.pillar || '').toLowerCase().includes(q) ||
+          (p.tagged_companies || []).some(c => c.toLowerCase().includes(q))
         );
       }}
 
@@ -328,4 +348,4 @@ html_content = f"""<!DOCTYPE html>
 with open(DASHBOARD_FILE, "w", encoding="utf-8") as f:
     f.write(html_content)
 
-print(f"Dashboard updated: {live_count} live, {remaining_count} queued -> {DASHBOARD_FILE}")
+print(f"Dashboard updated: {live_count} live, {remaining_count} queued ({total_days} days / {len(posts)} total) -> {DASHBOARD_FILE}")

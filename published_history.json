@@ -733,11 +733,35 @@
     "response": "{\"id\":\"urn:li:share:7542642739247669249\"}"
   },
   {
+    "id": "post_e_047",
+    "published_at": "2026-12-26T19:40:07.866720",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why High Performers Get Trapped in Dead-End Roles (Engineering Culture - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7542592590580428800\"}"
+  },
+  {
+    "id": "post_m_048",
+    "published_at": "2026-12-27T09:29:28.196490",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Production RAG is 80% Data Chunking, 20% Model (Clean Code Principles - Part 4)",
+    "slot": "Morning (Visual / Practical Framework)",
+    "response": "{\"id\":\"urn:li:share:7542801301026316288\"}"
+  },
+  {
     "id": "post_m_047",
     "published_at": "2026-12-27T10:39:38.555102",
     "target": "urn:li:person:uqUMMW_vWb",
     "topic": "The 4 SRE Golden Signals Google Uses (SRE Playbook - Part 4)",
     "slot": "Morning (Visual / Practical Framework)",
     "response": "{\"id\":\"urn:li:share:7542902004679925760\"}"
+  },
+  {
+    "id": "post_e_048",
+    "published_at": "2026-12-27T18:53:33.142527",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Boring Technology is Your Greatest Advantage (Hiring & Mentorship - Part 6)",
+    "slot": "Evening (Workplace Narrative & Lessons)",
+    "response": "{\"id\":\"urn:li:share:7542943262358142976\"}"
   }
 ]

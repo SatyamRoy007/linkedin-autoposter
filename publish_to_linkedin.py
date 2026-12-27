@@ -2,10 +2,10 @@
 LinkedIn Auto-Poster Script (Cloud & Local)
 --------------------------------------------
 Publishes 1 high-impact visual post/day to LinkedIn for Akhil Roy.
-- Automatically generates & attaches a 1080x1350 (4:5) infographic PNG for EVERY upcoming post.
-- Enforces a 16-hour anti-cannibalization cooldown & peak IST hours guard (07:00-22:59 IST).
-- Attaches native CompanyAttributedEntity mentions for verified organization URNs
-  with automatic fallback to clean text + company hashtags.
+- Technical Blueprints -> 6-slide swipeable 1080x1350 PDF Carousel via /rest/documents + /rest/posts
+  (with automatic fallback to 4:5 PNG image via /v2/ugcPosts if REST document upload fails).
+- Career & Leadership Playbooks -> 4:5 (1080x1350) PNG Infographic via /v2/assets + /v2/ugcPosts.
+- Enforces 16h anti-cannibalization cooldown & peak IST window guard (07:00-22:59 IST).
 """
 
 import os
@@ -16,7 +16,7 @@ import urllib.request
 import urllib.error
 from datetime import datetime, timedelta, timezone
 
-from generate_card_image import generate_card_png
+from generate_card_image import generate_card_png, generate_carousel_pdf
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 DATABASE_FILE = os.path.join(DIR, "posts_database.json")
@@ -27,6 +27,7 @@ LOG_FILE = os.path.join(DIR, "posting_log.txt")
 DEFAULT_PERSON_URN = "urn:li:person:uqUMMW_vWb"
 IST = timezone(timedelta(hours=5, minutes=30))
 COOLDOWN_HOURS = 16
+LINKEDIN_REST_VERSION = "202611"
 
 
 def log(msg):
@@ -157,6 +158,93 @@ def build_mention_attributes(text, company_mentions):
     return attributes
 
 
+def put_binary_upload(upload_url, file_path, content_type, access_token):
+    with open(file_path, "rb") as f:
+        raw_bytes = f.read()
+
+    for include_auth in (True, False):
+        headers = {"Content-Type": content_type}
+        if include_auth:
+            headers["Authorization"] = f"Bearer {access_token}"
+        put_req = urllib.request.Request(upload_url, data=raw_bytes, headers=headers, method="PUT")
+        try:
+            with urllib.request.urlopen(put_req) as put_resp:
+                if 200 <= put_resp.status < 300:
+                    return True
+        except urllib.error.HTTPError as e:
+            if include_auth and e.code in (400, 403):
+                continue
+            raise
+    return False
+
+
+def upload_pdf_carousel(pdf_path, access_token, person_urn):
+    """Initialize & upload a multi-slide PDF document via LinkedIn REST Documents API."""
+    init_url = "https://api.linkedin.com/rest/documents?action=initializeUpload"
+    req = urllib.request.Request(
+        init_url,
+        data=json.dumps({"initializeUploadRequest": {"owner": person_urn}}).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+            "X-Restli-Protocol-Version": "2.0.0",
+            "Linkedin-Version": LINKEDIN_REST_VERSION,
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+
+    doc_urn = data["value"]["document"]
+    upload_url = data["value"]["uploadUrl"]
+    if put_binary_upload(upload_url, pdf_path, "application/pdf", access_token):
+        return doc_urn
+    return None
+
+
+def publish_rest_document_post(text, doc_urn, doc_title, access_token, person_urn):
+    """Publish a multi-slide swipeable PDF carousel via POST /rest/posts."""
+    url = "https://api.linkedin.com/rest/posts"
+    payload = {
+        "author": person_urn,
+        "commentary": text,
+        "visibility": "PUBLIC",
+        "distribution": {
+            "feedDistribution": "MAIN_FEED",
+            "targetEntities": [],
+            "thirdPartyDistributionChannels": [],
+        },
+        "content": {
+            "media": {
+                "title": doc_title[:200] if doc_title else "Engineering Blueprint",
+                "id": doc_urn,
+            }
+        },
+        "lifecycleState": "PUBLISHED",
+        "isReshareDisabledByAuthor": False,
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Authorization": f"Bearer {access_token}",
+            "Content-Type": "application/json",
+            "X-Restli-Protocol-Version": "2.0.0",
+            "Linkedin-Version": LINKEDIN_REST_VERSION,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req) as resp:
+            rest_id = resp.headers.get("x-restli-id") or ""
+            body = resp.read().decode("utf-8")
+            if not body and rest_id:
+                body = json.dumps({"id": rest_id})
+            return True, resp.status, body
+    except urllib.error.HTTPError as e:
+        return False, e.code, e.read().decode("utf-8")
+
+
 def upload_image_asset(image_path, access_token, person_urn):
     reg_url = "https://api.linkedin.com/v2/assets?action=registerUpload"
     reg_payload = {
@@ -186,23 +274,8 @@ def upload_image_asset(image_path, access_token, person_urn):
     value = reg_data["value"]
     asset_urn = value["asset"]
     upload_url = value["uploadMechanism"]["com.linkedin.digitalmedia.uploading.MediaUploadHttpRequest"]["uploadUrl"]
-
-    with open(image_path, "rb") as f:
-        img_bytes = f.read()
-
-    for include_auth in (True, False):
-        headers = {"Content-Type": "image/png"}
-        if include_auth:
-            headers["Authorization"] = f"Bearer {access_token}"
-        put_req = urllib.request.Request(upload_url, data=img_bytes, headers=headers, method="PUT")
-        try:
-            with urllib.request.urlopen(put_req) as put_resp:
-                if 200 <= put_resp.status < 300:
-                    return asset_urn
-        except urllib.error.HTTPError as e:
-            if include_auth and e.code in (400, 403):
-                continue
-            raise
+    if put_binary_upload(upload_url, image_path, "image/png", access_token):
+        return asset_urn
     return None
 
 
@@ -253,10 +326,32 @@ def send_ugc_post(text, access_token, person_urn, attributes=None, asset_urn=Non
 
 def publish_via_linkedin_api(post, access_token, person_urn):
     text = post["full_text"]
-    should_attach_image = post.get("attach_image", True)
-    asset_urn = None
+    media_title = post.get("base_title") or post.get("topic") or "Engineering Playbook"
 
-    if should_attach_image:
+    # Strategy 1: For technical blueprints, publish a 6-slide swipeable PDF carousel via /rest/posts
+    if post.get("card_style") == "blueprint":
+        tmp_pdf = os.path.join(tempfile.gettempdir(), f"{post['id']}_carousel.pdf")
+        try:
+            generate_carousel_pdf(post, tmp_pdf)
+            doc_urn = upload_pdf_carousel(tmp_pdf, access_token, person_urn)
+            if doc_urn:
+                log(f"Uploaded 6-slide PDF carousel document: {doc_urn}")
+                ok, code, body = publish_rest_document_post(text, doc_urn, media_title, access_token, person_urn)
+                if ok:
+                    return True, body, "PDF_CAROUSEL"
+                log(f"Warning: /rest/posts PDF carousel returned HTTP {code} ({body}); falling back to 4:5 PNG image...")
+        except Exception as e:
+            log(f"Warning: PDF carousel upload failed ({e}); falling back to 4:5 PNG image...")
+        finally:
+            if os.path.exists(tmp_pdf):
+                try:
+                    os.remove(tmp_pdf)
+                except Exception:
+                    pass
+
+    # Strategy 2: 4:5 (1080x1350) PNG Infographic via /v2/ugcPosts
+    asset_urn = None
+    if post.get("attach_image", True):
         tmp_path = os.path.join(tempfile.gettempdir(), f"{post['id']}.png")
         try:
             generate_card_png(post, tmp_path)
@@ -273,7 +368,7 @@ def publish_via_linkedin_api(post, access_token, person_urn):
                     pass
 
     attributes = build_mention_attributes(text, post.get("company_mentions"))
-    media_title = post.get("base_title") or post.get("topic") or ""
+    media_format = "IMAGE_4x5" if asset_urn else "TEXT"
 
     if attributes:
         ok, code, body = send_ugc_post(
@@ -281,21 +376,21 @@ def publish_via_linkedin_api(post, access_token, person_urn):
             attributes=attributes, asset_urn=asset_urn, media_title=media_title
         )
         if ok:
-            return True, body, bool(asset_urn)
+            return True, body, media_format
         if code in (400, 403):
             log(f"Company mention attribute returned HTTP {code}; retrying cleanly without attributes...")
             ok2, _, body2 = send_ugc_post(
                 text, access_token, person_urn,
                 attributes=None, asset_urn=asset_urn, media_title=media_title
             )
-            return ok2, body2, bool(asset_urn)
-        return False, body, bool(asset_urn)
+            return ok2, body2, media_format
+        return False, body, media_format
 
     ok, _, body = send_ugc_post(
         text, access_token, person_urn,
         attributes=None, asset_urn=asset_urn, media_title=media_title
     )
-    return ok, body, bool(asset_urn)
+    return ok, body, media_format
 
 
 def main():
@@ -320,10 +415,13 @@ def main():
 
     if dry_run:
         attrs = build_mention_attributes(post["full_text"], post.get("company_mentions"))
-        if post.get("attach_image", True):
-            tmp_path = os.path.join(tempfile.gettempdir(), f"{post['id']}_dryrun.png")
-            generate_card_png(post, tmp_path)
-            log(f"[DRY RUN] Generated 4:5 {post.get('card_style', 'blueprint')} card ({os.path.getsize(tmp_path)} bytes): {tmp_path}")
+        if post.get("card_style") == "blueprint":
+            tmp_pdf = os.path.join(tempfile.gettempdir(), f"{post['id']}_dryrun.pdf")
+            generate_carousel_pdf(post, tmp_pdf)
+            log(f"[DRY RUN] Generated 6-slide 1080x1350 PDF carousel ({os.path.getsize(tmp_pdf)} bytes): {tmp_pdf}")
+        tmp_png = os.path.join(tempfile.gettempdir(), f"{post['id']}_dryrun.png")
+        generate_card_png(post, tmp_png)
+        log(f"[DRY RUN] Generated 4:5 PNG card ({os.path.getsize(tmp_png)} bytes): {tmp_png}")
         log(f"[DRY RUN] Verified URN attributes count: {len(attrs)}")
         log("[DRY RUN] Completed without publishing.")
         return
@@ -336,9 +434,9 @@ def main():
         sys.exit(1)
 
     log(f"Publishing to LinkedIn as {person_urn}...")
-    success, res, has_image = publish_via_linkedin_api(post, access_token, person_urn)
+    success, res, media_format = publish_via_linkedin_api(post, access_token, person_urn)
     if success:
-        log(f"✅ Post successfully published live on LinkedIn! (4:5 Visual attached: {has_image})")
+        log(f"✅ Post successfully published live on LinkedIn! (Format: {media_format})")
         save_history({
             "id": post["id"],
             "published_at": datetime.now(IST).isoformat(),
@@ -346,7 +444,7 @@ def main():
             "topic": post["topic"],
             "slot": post["slot"],
             "tagged_companies": post.get("tagged_companies", []),
-            "has_image": has_image,
+            "media_format": media_format,
             "response": res
         })
     else:

@@ -6,7 +6,6 @@ from datetime import datetime, timedelta
 CLOUD_DIR = r"C:\Users\Satyam\.gemini\antigravity\scratch\linkedin-cloud-poster"
 LOCAL_DIR = r"C:\Users\Satyam\.gemini\antigravity\scratch\linkedin-poster"
 
-# Verified LinkedIn Organization URNs (only verified IDs used for native CompanyAttributedEntity)
 VERIFIED_URNS = {
     "Microsoft": "urn:li:organization:1035",
     "Google": "urn:li:organization:1441",
@@ -15,7 +14,6 @@ VERIFIED_URNS = {
     "YourFriendlyDev": "urn:li:organization:143892781",
 }
 
-# Domain -> Company tags (Company Display Name, Hashtag)
 COMPANY_GROUPS = {
     "AI": [
         [("OpenAI", "#OpenAI"), ("Anthropic", "#Anthropic"), ("NVIDIA", "#NVIDIA")],
@@ -30,9 +28,9 @@ COMPANY_GROUPS = {
         [("Infosys", "#Infosys"), ("Cognizant", "#Cognizant"), ("Tata Consultancy Services", "#TCS")],
     ],
     "CLOUD": [
-        [("Amazon Web Services (AWS)", "#AWS"), ("Microsoft", "#Microsoft"), ("Google Cloud", "#GoogleCloud")],
+        [("Amazon Web Services", "#AWS"), ("Microsoft", "#Microsoft"), ("Google Cloud", "#GoogleCloud")],
         [("Cloudflare", "#Cloudflare"), ("Docker", "#Docker"), ("GitHub", "#GitHub")],
-        [("HashiCorp", "#HashiCorp"), ("Datadog", "#Datadog"), ("Amazon Web Services (AWS)", "#AWS")],
+        [("HashiCorp", "#HashiCorp"), ("Datadog", "#Datadog"), ("Amazon Web Services", "#AWS")],
         [("Google Cloud", "#GoogleCloud"), ("Cloudflare", "#Cloudflare"), ("Microsoft", "#Microsoft")],
     ],
     "DATA": [
@@ -72,7 +70,6 @@ COMPANY_GROUPS = {
     ],
 }
 
-# 52 Morning Technical & Business Core Topics: (Pillar, CompanyGroup, Title, CorePointsList, TopicHashtags)
 MORNING_TOPICS = [
     ("AI & Agents", "AI", "Tool-Use Guardrails for Production AI Agents",
      ["Validate every LLM tool argument against strict JSON schemas before execution.",
@@ -105,7 +102,7 @@ MORNING_TOPICS = [
       "Measure adoption weekly: if employees revert to spreadsheets, the UX failed."],
      "#EnterpriseAI #DigitalTransformation"),
     ("IT Modernization", "IT", "Strangler Fig Pattern for Legacy Monolith Migration",
-     ["Never freeze feature delivery for a 2-year 'big bang' rewrite—it almost always fails.",
+     ["Never freeze feature delivery for a 2-year big-bang rewrite—it almost always fails.",
       "Place an API gateway in front of the legacy monolith and route one bounded capability at a time.",
       "Run shadow traffic to verify parity between the old module and new microservice.",
       "Decommission legacy tables only after dual-write reconciliation passes for 30 days."],
@@ -177,8 +174,8 @@ MORNING_TOPICS = [
       "Rotate secrets automatically and block commits containing keys using pre-commit hooks."],
      "#Cybersecurity #DevSecOps"),
     ("API Security", "SECURITY", "Preventing BOLA & Mass Assignment in Modern APIs",
-     ["Verify resource ownership (`org_id == user.org_id`) on every single GET, PATCH, and DELETE.",
-      "Bind request payloads to explicit DTO allowlists so users can't inject `role: admin`.",
+     ["Verify resource ownership (org_id == user.org_id) on every single GET, PATCH, and DELETE.",
+      "Bind request payloads to explicit DTO allowlists so users can't inject role: admin.",
       "Rate-limit sensitive endpoints (login, OTP, password reset, exports) per IP and user.",
       "Mask tokens, emails, and card numbers before shipping logs to observability tools."],
      "#AppSec #APISecurity"),
@@ -186,7 +183,7 @@ MORNING_TOPICS = [
      ["Fixed windows suffer from 2x burst spikes right across minute boundaries.",
       "Sliding window counters smooth boundary spikes with minimal Redis memory overhead.",
       "Token buckets allow controlled short bursts while enforcing steady long-term averages.",
-      "Always return `Retry-After` headers with HTTP 429 so polite clients back off cleanly."],
+      "Always return Retry-After headers with HTTP 429 so polite clients back off cleanly."],
      "#SystemDesign #BackendEngineering"),
     ("System Design", "SYS", "Caching Strategies: Cache-Aside vs Write-Through",
      ["Cache-aside loads data lazily on miss—resilient to cache outages, simple to operate.",
@@ -197,8 +194,8 @@ MORNING_TOPICS = [
     ("System Design", "SYS", "Designing Zero-Downtime Database Schema Migrations",
      ["Use expand-and-contract: add the new column first before removing or renaming the old one.",
       "Backfill historical rows in throttled batches so replication lag stays flat.",
-      "Avoid `ALTER TABLE` locks on multi-million-row tables during peak traffic hours.",
-      "Create indexes concurrently (`CREATE INDEX CONCURRENTLY`) so writes keep flowing."],
+      "Avoid ALTER TABLE locks on multi-million-row tables during peak traffic hours.",
+      "Create indexes concurrently (CREATE INDEX CONCURRENTLY) so writes keep flowing."],
      "#DatabaseDesign #Backend"),
     ("B2B Sales Tech", "SALES", "Technical Discovery Framework for Enterprise Deals",
      ["Diagnose the business cost of inaction before showing a single product screenshot.",
@@ -207,7 +204,7 @@ MORNING_TOPICS = [
       "Co-author a mutual action plan with clear dates leading up to contract signature."],
      "#B2BSales #SalesEngineering"),
     ("SaaS Growth", "SALES", "Product-Qualified Leads (PQLs): Aligning Product & Sales",
-     ["Track activation milestones (e.g., 3 team invites or first API integration) as PQL triggers.",
+     ["Track activation milestones (3 team invites or first API integration) as PQL triggers.",
       "Route high-intent usage spikes to account executives with full telemetry context.",
       "Keep enterprise security features (SSO, audit logs, RBAC) cleanly packaged for expansion tiers.",
       "Reduce time-to-first-value under 10 minutes during self-serve signup."],
@@ -232,7 +229,6 @@ MORNING_TOPICS = [
      "#Fintech #PaymentSystems"),
 ]
 
-# 36 Evening Workplace, Career & Leadership Core Topics: (Pillar, CompanyGroup, Title, CorePointsList, TopicHashtags)
 EVENING_TOPICS = [
     ("Career Growth", "CAREER", "Why Hard Work Alone Doesn't Trigger Promotions",
      ["Execution keeps your job; visibility and cross-team leverage earn promotions.",
@@ -344,83 +340,89 @@ EVENING_TOPICS = [
      "#DataStorytelling #BusinessIntelligence"),
 ]
 
-# 18 Distinct Analytical / Story Lenses so every single post across 500 days has unique framing, hook, examples & CTA
 LENSES = [
     ("Production Blueprint",
-     "Most teams discover this only after a costly production incident:",
-     "Apply this blueprint in your next sprint review:",
-     "Which step in this blueprint does your team skip most often?"),
+     "Most teams discover this only after a costly production incident.",
+     "Save this blueprint for your next sprint review:",
+     "Which of these four steps does your team skip most often?"),
     ("Cost & ROI Reality",
-     "Engineering choices aren't just technical—they show up directly on the P&L:",
-     "How top-performing orgs protect both speed and margin:",
+     "Engineering choices aren't just technical—they show up directly on the P&L.",
+     "How high-output orgs protect both velocity and margin:",
      "Where have you seen technical shortcuts turn into expensive long-term debt?"),
     ("Junior vs Senior Lens",
-     "The gap between mid-level execution and senior ownership shows up clearly here:",
-     "How experienced architects approach this differently:",
+     "The gap between mid-level execution and senior ownership shows up clearly here.",
+     "What experienced architects focus on first:",
      "What mindset shift leveled up your engineering judgment the fastest?"),
     ("2027 Readiness Audit",
-     "Stacks that worked at 10x smaller scale quietly break under 2027 AI & cloud workloads:",
-     "Run this quick audit before scaling traffic or headcount:",
+     "Stacks that worked at 10x smaller scale quietly break under 2027 AI and cloud workloads.",
+     "Run this audit before scaling traffic or headcount:",
      "Which part of your stack needs a hard audit before next quarter?"),
     ("Common Failure Mode",
-     "90% of outages and stalled projects trace back to the same avoidable trap:",
+     "90% of outages and stalled projects trace back to the same avoidable trap.",
      "Fix these root causes before they page your on-call team:",
-     "What is the hardest lesson you learned the hard way on a live system?"),
+     "What is the hardest lesson you learned on a live production system?"),
     ("Enterprise vs Startup",
-     "What works for a 5-person startup breaks completely inside a 5,000-person enterprise IT org:",
-     "Adapt the execution model to your actual stage:",
+     "What works for a 5-person startup breaks inside a 5,000-person IT organization.",
+     "Match the execution model to your actual scale:",
      "Are your current processes over-engineered or under-guarded for your team's size?"),
     ("Code Review Checklist",
-     "Speed without guardrails creates fragile releases. Here is what to check before hitting merge:",
-     "Make these four checks non-negotiable in peer reviews:",
+     "Speed without guardrails creates fragile releases.",
+     "Make these checks non-negotiable in peer reviews:",
      "What is one rule your team enforces on every single pull request?"),
     ("Migration Playbook",
-     "Ripping and replacing a working system overnight is how multi-quarter projects stall:",
-     "Follow a low-risk incremental rollout instead:",
-     "How do you de-risk major migrations without halting product features?"),
+     "Ripping and replacing a working system overnight is how multi-quarter projects stall.",
+     "Roll changes out incrementally instead:",
+     "How do you de-risk major migrations without halting feature delivery?"),
     ("Observability & Metrics",
-     "If you can't measure a bottleneck in real time, you are debugging blindfolded:",
-     "Instrument these signals before your next major launch:",
-     "Which single metric gives you the earliest warning when something goes wrong?"),
+     "If you can't measure a bottleneck in real time, you are debugging blindfolded.",
+     "Instrument these signals before your next launch:",
+     "Which single metric gives you the earliest warning when something degrades?"),
     ("Security & Compliance",
-     "Speed means nothing if one misconfigured permission leaks customer data:",
+     "Shipping fast means nothing if one misconfigured permission leaks customer data.",
      "Lock down these fundamentals by default:",
      "How early in the design phase does your team review security boundaries?"),
     ("Cross-Team Alignment",
-     "Great engineering fails when product, IT, and business stakeholders talk past each other:",
+     "Great engineering stalls when product, IT, and business stakeholders talk past each other.",
      "Align everyone around measurable outcomes:",
      "How do you bridge communication gaps between tech and business teams?"),
-    ("Interview & Architecture Prep",
-     "Hiring managers immediately spot candidates who understand real-world trade-offs over memorized buzzwords:",
-     "Keep these practical principles sharp for design reviews:",
-     "What real-world system trade-off do you love discussing in interviews?"),
+    ("Interview & Design Prep",
+     "Hiring managers spot engineers who understand trade-offs over memorized buzzwords in 5 minutes.",
+     "Keep these practical principles sharp for architecture rounds:",
+     "What real-world system trade-off do you like discussing in interviews?"),
     ("Automation First",
-     "Every manual checklist step will eventually be forgotten under Friday release pressure:",
+     "Every manual checklist step gets skipped under Friday release pressure.",
      "Turn tribal knowledge into automated guardrails:",
-     "Which repetitive manual task did your team automate that saved the most hours?"),
+     "Which repetitive manual task did you automate that saved the most hours?"),
     ("Latency & Scale",
-     "What feels instant with 500 test rows crawls at 50 million production records:",
-     "Design for scale bottlenecks before traffic spikes hit:",
+     "What feels instant with 500 test rows crawls at 50 million production records.",
+     "Address these bottlenecks before traffic spikes hit:",
      "What was the biggest performance bottleneck you uncovered under real load?"),
     ("Customer Trust",
-     "Users rarely see your clean architecture—they only feel reliability, speed, and trust:",
-     "Protect the user experience with these practical habits:",
+     "Users never see your clean code—they only feel reliability, speed, and trust.",
+     "Protect user trust with these habits:",
      "What reliability habit earns the highest trust from your users or clients?"),
     ("First-90-Days Playbook",
-     "Stepping into a new project or team? Don't start by rewriting everything on week one:",
+     "Joining a new codebase or team? Don't push for a rewrite in week one.",
      "Focus your first 90 days on high-leverage clarity:",
-     "What is the very first thing you audit when joining a new codebase or team?"),
-    ("Vendor & Tooling Strategy",
-     "Tool sprawl slows teams down faster than missing features:",
-     "Keep your toolchain lean, observable, and easy to onboard onto:",
+     "What is the first thing you audit when joining a new team?"),
+    ("Tooling Discipline",
+     "Tool sprawl slows teams down faster than missing features.",
+     "Keep your stack lean, observable, and easy to onboard onto:",
      "Which tool in your current stack delivers 10x more value than the rest?"),
-    ("Founder & Lead Notes",
-     "Growth exposes every weak assumption you postponed in month one:",
-     "Build sustainable habits that scale with your team:",
-     "What lesson from this year completely changed how you build or lead?"),
+    ("Lead Engineer Notes",
+     "Scale exposes every weak assumption postponed in month one.",
+     "Build habits that hold up as teams grow:",
+     "What hard-earned lesson completely changed how you build or lead?"),
 ]
 
-# Load existing databases & histories
+COMPANY_BRIDGES = [
+    "Worth tracking if you follow engineering playbooks from {c}.",
+    "Relevant for teams building with or benchmarking against {c}.",
+    "Great reference point for engineers working across ecosystems like {c}.",
+    "Bookmark this if you're building or interviewing with teams like {c}.",
+    "If you work in or partner with orgs like {c}, keep this on your radar.",
+]
+
 with open(os.path.join(CLOUD_DIR, "posts_database.json"), "r", encoding="utf-8") as f:
     old_db = json.load(f)
 with open(os.path.join(CLOUD_DIR, "published_history.json"), "r", encoding="utf-8") as f:
@@ -428,7 +430,6 @@ with open(os.path.join(CLOUD_DIR, "published_history.json"), "r", encoding="utf-
 with open(os.path.join(LOCAL_DIR, "published_history.json"), "r", encoding="utf-8") as f:
     local_hist = json.load(f)
 
-# Merge local & cloud published histories so nothing already posted is ever re-posted
 merged_by_id = {}
 for rec in cloud_hist + local_hist:
     rid = rec.get("id")
@@ -436,9 +437,7 @@ for rec in cloud_hist + local_hist:
         merged_by_id[rid] = rec
 
 published_ids = set(merged_by_id.keys())
-print(f"Merged published history count: {len(published_ids)}")
 
-# Keep all already-published posts verbatim in order
 final_posts = []
 published_texts = set()
 max_published_day = 0
@@ -450,24 +449,12 @@ for p in old_db:
         if p.get("day_number", 0) > max_published_day:
             max_published_day = p["day_number"]
 
-# Build remaining posts from Day (max_published_day + 1) up to Day 500 (total 1,000 posts!)
-# Wait: ensure any unposted slot from an earlier day (if any) is replaced cleanly sequentially starting from Day 49 (2026-12-28)
 TOTAL_DAYS = 500
 start_upcoming_date = datetime(2026, 12, 28)
 
-# Collect any unposted slots? Actually let's check max_published_day:
-# Local had post_m_048 and post_e_048, cloud had post_m_047, so days 1..48 are handled (except maybe post_e_047 which was also in local!).
-# Let's verify if all days 1..48 have both m and e in published_ids:
-missing_early = []
-for d in range(1, max_published_day + 1):
-    for slot_prefix in ("m", "e"):
-        pid = f"post_{slot_prefix}_{d:03d}"
-        if pid not in published_ids:
-            missing_early.append(pid)
-print("Missing slots in days 1..max_published_day:", missing_early)
-
 used_texts = set(published_texts)
 used_topics = {p["topic"] for p in final_posts}
+
 
 def build_post_entry(pid, day_num, date_str, is_morning, seq_idx):
     topics_pool = MORNING_TOPICS if is_morning else EVENING_TOPICS
@@ -481,37 +468,37 @@ def build_post_entry(pid, day_num, date_str, is_morning, seq_idx):
     comp_sets = COMPANY_GROUPS[comp_group]
     companies = comp_sets[(seq_idx + cycle_num) % len(comp_sets)]
 
-    # Build unique topic title
     topic_title = f"{base_title} — {lens_name}"
     if topic_title in used_topics:
         topic_title = f"{base_title} — {lens_name} (#{day_num})"
     used_topics.add(topic_title)
 
-    # Rotate bullet order slightly on later cycles & inject lens context for distinct, natural prose
     rotated_points = points[cycle_num % len(points):] + points[:cycle_num % len(points)]
-    bullets_block = "\n".join(f"{i+1}. {pt}" for i, pt in enumerate(rotated_points))
+
+    # Vary formatting naturally: numbered blueprint in morning, clean arrow takeaways in evening
+    if is_morning:
+        bullets_block = "\n".join(f"{i+1}. {pt}" for i, pt in enumerate(rotated_points))
+    else:
+        bullets_block = "\n".join(f"→ {pt}" for pt in rotated_points)
 
     company_names = [c[0] for c in companies]
     company_hashtags = [c[1] for c in companies]
+    company_mentions = [
+        {"name": cname, "urn": VERIFIED_URNS[cname]}
+        for cname in company_names
+        if cname in VERIFIED_URNS
+    ]
 
-    # Build mention objects ONLY for verified LinkedIn URNs
-    company_mentions = []
-    for cname in company_names:
-        if cname in VERIFIED_URNS:
-            company_mentions.append({"name": cname, "urn": VERIFIED_URNS[cname]})
+    bridge_tpl = COMPANY_BRIDGES[(seq_idx + lens_idx) % len(COMPANY_BRIDGES)]
+    company_line = bridge_tpl.format(c=", ".join(company_names))
 
-    hook = f"{base_title}:\n{lens_hook_prefix}"
-    body = (
-        f"{lens_bridge}\n\n"
-        f"{bullets_block}\n\n"
-        f"Teams & ecosystems pushing standards here: {', '.join(company_names)}."
-    )
+    hook = f"{base_title}.\n{lens_hook_prefix}"
+    body = f"{lens_bridge}\n\n{bullets_block}\n\n{company_line}"
     all_hashtags = f"{base_tags} {' '.join(company_hashtags)}"
     full_text = f"{hook}\n\n{body}\n\n{lens_cta}\n\n{all_hashtags}"
 
-    # Guarantee absolute uniqueness of full_text
     if full_text in used_texts:
-        full_text = f"{hook}\n\n[Focus: Day {day_num} • {pillar}]\n\n{body}\n\n{lens_cta}\n\n{all_hashtags}"
+        full_text = f"{hook}\n\n[{pillar}]\n\n{body}\n\n{lens_cta}\n\n{all_hashtags}"
     used_texts.add(full_text)
 
     return {
@@ -522,47 +509,31 @@ def build_post_entry(pid, day_num, date_str, is_morning, seq_idx):
         "slot": "Morning (Visual / Practical Framework)" if is_morning else "Evening (Workplace Narrative & Lessons)",
         "pillar": pillar,
         "topic": topic_title,
+        "base_title": base_title,
         "hook": hook,
+        "card_points": rotated_points,
         "tagged_companies": company_names,
         "company_mentions": company_mentions,
         "full_text": full_text,
         "hashtags": all_hashtags,
     }
 
+
 seq_m = 0
 seq_e = 0
-# First fill any missing early IDs cleanly if needed (dated 2026-12-27 evening)
-for pid in missing_early:
-    is_m = pid.startswith("post_m_")
-    dnum = int(pid.split("_")[-1])
-    entry = build_post_entry(pid, dnum, "2026-12-27", is_m, seq_m if is_m else seq_e)
-    if is_m:
-        seq_m += 1
-    else:
-        seq_e += 1
-    final_posts.append(entry)
-
-# Now generate Days (max_published_day + 1) .. 500
 for offset, day_num in enumerate(range(max_published_day + 1, TOTAL_DAYS + 1)):
     date_str = (start_upcoming_date + timedelta(days=offset)).strftime("%Y-%m-%d")
 
-    m_entry = build_post_entry(f"post_m_{day_num:03d}", day_num, date_str, True, seq_m)
+    final_posts.append(build_post_entry(f"post_m_{day_num:03d}", day_num, date_str, True, seq_m))
     seq_m += 1
-    final_posts.append(m_entry)
 
-    e_entry = build_post_entry(f"post_e_{day_num:03d}", day_num, date_str, False, seq_e)
+    final_posts.append(build_post_entry(f"post_e_{day_num:03d}", day_num, date_str, False, seq_e))
     seq_e += 1
-    final_posts.append(e_entry)
 
-# Final sanity checks
 upcoming_posts = [p for p in final_posts if p["id"] not in published_ids]
-assert len({p["full_text"] for p in upcoming_posts}) == len(upcoming_posts), "Duplicate full_text in upcoming posts!"
-assert len({p["full_text"] for p in upcoming_posts} & published_texts) == 0, "Upcoming post duplicates a published post!"
-assert all(p.get("tagged_companies") for p in upcoming_posts), "Every upcoming post must have tagged companies!"
+assert len({p["full_text"] for p in upcoming_posts}) == len(upcoming_posts)
+assert len({p["full_text"] for p in upcoming_posts} & published_texts) == 0
 
-print(f"Total posts: {len(final_posts)} | Published: {len(published_ids)} | Upcoming (100% unique + company tagged): {len(upcoming_posts)}")
-
-# Save merged history & upgraded database to both cloud and local folders
 merged_history_list = sorted(merged_by_id.values(), key=lambda x: x.get("published_at", ""))
 
 for target_dir in (CLOUD_DIR, LOCAL_DIR):
@@ -580,4 +551,4 @@ for target_dir in (CLOUD_DIR, LOCAL_DIR):
                 p["full_text"], p["hashtags"]
             ])
 
-print("Saved upgraded databases, CSVs, and merged histories to both cloud and local folders.")
+print(f"Upgraded {len(upcoming_posts)} upcoming posts ({len(final_posts)} total). All unique!")

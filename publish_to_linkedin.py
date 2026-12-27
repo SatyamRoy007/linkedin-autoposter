@@ -1,8 +1,9 @@
 """
 LinkedIn Auto-Poster Script (Cloud & Local)
 --------------------------------------------
-Publishes scheduled posts to LinkedIn for Akhil Roy.
-- Automatically generates & attaches a 1080x1350 (4:5) infographic PNG for Morning posts.
+Publishes 1 high-impact visual post/day to LinkedIn for Akhil Roy.
+- Automatically generates & attaches a 1080x1350 (4:5) infographic PNG for EVERY upcoming post.
+- Enforces a 16-hour anti-cannibalization cooldown & peak IST hours guard (07:00-22:59 IST).
 - Attaches native CompanyAttributedEntity mentions for verified organization URNs
   with automatic fallback to clean text + company hashtags.
 """
@@ -13,7 +14,7 @@ import json
 import tempfile
 import urllib.request
 import urllib.error
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 from generate_card_image import generate_card_png
 
@@ -24,10 +25,12 @@ HISTORY_FILE = os.path.join(DIR, "published_history.json")
 LOG_FILE = os.path.join(DIR, "posting_log.txt")
 
 DEFAULT_PERSON_URN = "urn:li:person:uqUMMW_vWb"
+IST = timezone(timedelta(hours=5, minutes=30))
+COOLDOWN_HOURS = 16
 
 
 def log(msg):
-    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    timestamp = datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S IST")
     formatted = f"[{timestamp}] {msg}"
     print(formatted)
     try:
@@ -88,6 +91,46 @@ def get_next_scheduled_post():
     return None
 
 
+def parse_iso_dt(ts_str):
+    if not ts_str:
+        return None
+    try:
+        dt = datetime.fromisoformat(ts_str.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=IST)
+        return dt.astimezone(IST)
+    except Exception:
+        return None
+
+
+def check_guards(force=False):
+    if force:
+        return True
+
+    now_ist = datetime.now(IST)
+    if now_ist.hour < 7 or now_ist.hour >= 23:
+        log(f"Skipping run: current time {now_ist.strftime('%H:%M IST')} is outside peak window (07:00-22:59 IST).")
+        return False
+
+    history = load_history()
+    latest_dt = None
+    for h in history:
+        dt = parse_iso_dt(h.get("published_at"))
+        if dt and (latest_dt is None or dt > latest_dt):
+            latest_dt = dt
+
+    if latest_dt is not None:
+        hours_since = (now_ist - latest_dt).total_seconds() / 3600.0
+        if hours_since < COOLDOWN_HOURS:
+            log(
+                f"Skipping run: last post was {hours_since:.1f}h ago ({latest_dt.strftime('%Y-%m-%d %H:%M IST')}). "
+                f"Cooldown is {COOLDOWN_HOURS}h to prevent self-cannibalization."
+            )
+            return False
+
+    return True
+
+
 def utf16_len(s):
     return len(s.encode("utf-16-le")) // 2
 
@@ -115,7 +158,6 @@ def build_mention_attributes(text, company_mentions):
 
 
 def upload_image_asset(image_path, access_token, person_urn):
-    """Register and upload a PNG image to LinkedIn; returns asset URN or None."""
     reg_url = "https://api.linkedin.com/v2/assets?action=registerUpload"
     reg_payload = {
         "registerUploadRequest": {
@@ -148,7 +190,6 @@ def upload_image_asset(image_path, access_token, person_urn):
     with open(image_path, "rb") as f:
         img_bytes = f.read()
 
-    # Try PUT with Authorization first; if pre-signed URL rejects auth header, retry without it
     for include_auth in (True, False):
         headers = {"Content-Type": "image/png"}
         if include_auth:
@@ -184,9 +225,9 @@ def send_ugc_post(text, access_token, person_urn, attributes=None, asset_urn=Non
     if asset_urn:
         share_content["media"] = [{
             "status": "READY",
-            "description": {"text": media_title[:200] if media_title else "Engineering Blueprint"},
+            "description": {"text": media_title[:200] if media_title else "Engineering Visual"},
             "media": asset_urn,
-            "title": {"text": media_title[:200] if media_title else "Engineering Blueprint"}
+            "title": {"text": media_title[:200] if media_title else "Engineering Visual"}
         }]
 
     payload = {
@@ -212,11 +253,10 @@ def send_ugc_post(text, access_token, person_urn, attributes=None, asset_urn=Non
 
 def publish_via_linkedin_api(post, access_token, person_urn):
     text = post["full_text"]
-    is_morning = "Morning" in post.get("slot", "")
+    should_attach_image = post.get("attach_image", True)
     asset_urn = None
 
-    # Attach 4:5 visual infographic card for Morning framework posts
-    if is_morning:
+    if should_attach_image:
         tmp_path = os.path.join(tempfile.gettempdir(), f"{post['id']}.png")
         try:
             generate_card_png(post, tmp_path)
@@ -260,6 +300,7 @@ def publish_via_linkedin_api(post, access_token, person_urn):
 
 def main():
     dry_run = "--dry-run" in sys.argv
+    force = "--force" in sys.argv or os.environ.get("FORCE_POST", "").lower() == "true"
     access_token, person_urn = load_credentials()
 
     post = get_next_scheduled_post()
@@ -279,13 +320,15 @@ def main():
 
     if dry_run:
         attrs = build_mention_attributes(post["full_text"], post.get("company_mentions"))
-        is_morning = "Morning" in post.get("slot", "")
-        if is_morning:
+        if post.get("attach_image", True):
             tmp_path = os.path.join(tempfile.gettempdir(), f"{post['id']}_dryrun.png")
             generate_card_png(post, tmp_path)
-            log(f"[DRY RUN] Generated 4:5 card image ({os.path.getsize(tmp_path)} bytes): {tmp_path}")
+            log(f"[DRY RUN] Generated 4:5 {post.get('card_style', 'blueprint')} card ({os.path.getsize(tmp_path)} bytes): {tmp_path}")
         log(f"[DRY RUN] Verified URN attributes count: {len(attrs)}")
         log("[DRY RUN] Completed without publishing.")
+        return
+
+    if not check_guards(force=force):
         return
 
     if not access_token:
@@ -295,10 +338,10 @@ def main():
     log(f"Publishing to LinkedIn as {person_urn}...")
     success, res, has_image = publish_via_linkedin_api(post, access_token, person_urn)
     if success:
-        log(f"✅ Post successfully published live on LinkedIn! (Image attached: {has_image})")
+        log(f"✅ Post successfully published live on LinkedIn! (4:5 Visual attached: {has_image})")
         save_history({
             "id": post["id"],
-            "published_at": datetime.now().isoformat(),
+            "published_at": datetime.now(IST).isoformat(),
             "target": person_urn,
             "topic": post["topic"],
             "slot": post["slot"],

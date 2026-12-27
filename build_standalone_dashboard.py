@@ -101,7 +101,7 @@ html_content = f"""<!DOCTYPE html>
       <span class="updated-badge">Updated: {updated_at}</span>
     </h1>
     <p style="color: var(--subtext); margin-top: 4px;">
-      Publishing autonomously via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (09:00 AM &amp; 05:30 PM IST) — with domain-matched company tags on all upcoming posts.
+      Publishing 1 high-impact 4:5 visual post daily via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (~08:47 AM IST) — 0% repetition, 100% visual cards, domain-matched company tags.
     </p>
 
     <div class="stats-grid">
@@ -115,7 +115,7 @@ html_content = f"""<!DOCTYPE html>
       </div>
       <div class="stat-card">
         <div class="num" id="remainingPostsCount">{remaining_count}</div>
-        <div class="lbl">Unique Company-Tagged Queue</div>
+        <div class="lbl">Unique 4:5 Visual Queue</div>
       </div>
       <div class="stat-card">
         <div class="num" style="color: #0369a1; font-size: 16px;">{next_run_label}</div>
@@ -128,8 +128,8 @@ html_content = f"""<!DOCTYPE html>
       <button class="filter-btn active" data-filter="All" onclick="filterPosts('All')">All {total_days} Days ({len(posts)} Posts)</button>
       <button class="filter-btn" data-filter="LIVE" onclick="filterPosts('LIVE')">✅ Live ({live_count})</button>
       <button class="filter-btn" data-filter="QUEUED" onclick="filterPosts('QUEUED')">⏳ Queued ({remaining_count})</button>
-      <button class="filter-btn" data-filter="Morning" onclick="filterPosts('Morning')">🌅 Morning</button>
-      <button class="filter-btn" data-filter="Evening" onclick="filterPosts('Evening')">🌇 Evening</button>
+      <button class="filter-btn" data-filter="Blueprint" onclick="filterPosts('Blueprint')">🖼️ Tech Blueprints</button>
+      <button class="filter-btn" data-filter="Playbook" onclick="filterPosts('Playbook')">📖 Career Playbooks</button>
       <button class="filter-btn" data-filter="AI" onclick="filterPosts('AI')">AI &amp; Agents</button>
       <button class="filter-btn" data-filter="IT" onclick="filterPosts('IT')">IT &amp; Enterprise</button>
       <button class="filter-btn" data-filter="Cloud" onclick="filterPosts('Cloud')">Cloud &amp; DevOps</button>
@@ -204,14 +204,15 @@ html_content = f"""<!DOCTYPE html>
       container.innerHTML = posts.map(p => {{
         const record = historyById.get(p.id);
         const isLive = Boolean(record);
-        const isMorning = p.slot.includes('Morning');
+        const isMorning = p.slot.includes('Morning') || p.slot.includes('Blueprint') || p.slot.includes('09:00');
         const pillClass = isMorning ? 'slot-morning' : 'slot-evening';
         const cardClass = isLive ? 'published' : 'queued';
-        const timeIcon = isMorning ? '🌅' : '🌇';
+        const timeIcon = p.attach_image ? '🖼️' : (isMorning ? '🌅' : '🌇');
         const encodedText = encodeURIComponent(p.full_text);
         const shareUrn = extractShareUrn(record);
         const publishedTime = record ? formatPublishedAt(record.published_at) : '';
         const companies = Array.isArray(p.tagged_companies) ? p.tagged_companies : [];
+        const visualBadge = p.attach_image ? '<span class="pillar-tag" style="background:#f3e8ff;color:#6b21a8;">🖼️ 4:5 Card</span>' : '';
         const companyPills = companies.length
           ? `<div class="company-row">${{companies.map(c => `<span class="company-pill">🏢 ${{escapeHtml(c)}}</span>`).join('')}}</div>`
           : '';
@@ -226,6 +227,7 @@ html_content = f"""<!DOCTYPE html>
                 <div>
                   <span class="slot-pill ${{pillClass}}">${{timeIcon}} ${{escapeHtml(p.date)}} • ${{escapeHtml(p.time)}}</span>
                   <div class="pillar-tag">${{escapeHtml(p.pillar || 'Tech')}}</div>
+                  ${{visualBadge}}
                   ${{isLive
                     ? '<span class="state-tag state-live">✅ LIVE ON LINKEDIN</span>'
                     : '<span class="state-tag state-queue">⏳ QUEUED</span>'}}
@@ -295,7 +297,7 @@ html_content = f"""<!DOCTYPE html>
         filtered = filtered.filter(p => historyById.has(p.id));
       }} else if (currentFilter === 'QUEUED') {{
         filtered = filtered.filter(p => !historyById.has(p.id));
-      }} else if (currentFilter === 'Morning' || currentFilter === 'Evening') {{
+      }} else if (currentFilter === 'Blueprint' || currentFilter === 'Playbook') {{
         filtered = filtered.filter(p => p.slot.includes(currentFilter));
       }} else if (currentFilter !== 'All') {{
         const cf = currentFilter.toLowerCase();

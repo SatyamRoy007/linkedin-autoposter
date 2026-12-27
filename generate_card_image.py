@@ -131,22 +131,30 @@ def generate_card_png(post, out_path):
 
     for idx, pt in enumerate(points[:4]):
         draw.rounded_rectangle([72, y, width - 72, y + card_h], radius=18, fill=pal["card"], outline=pal["border"], width=2)
-        # Number badge
-        badge_size = 52
-        bx, by = 96, y + (card_h - badge_size) // 2
-        draw.rounded_rectangle([bx, by, bx + badge_size, by + badge_size], radius=12, fill=pal["accent"])
-        num_str = str(idx + 1)
-        nb = draw.textbbox((0, 0), num_str, font=f_num)
-        nw, nh = nb[2] - nb[0], nb[3] - nb[1]
-        draw.text((bx + (badge_size - nw) // 2, by + (badge_size - nh) // 2 - 4), num_str, fill=pal["badge_text"], font=f_num)
+        if post.get("card_style") == "editorial":
+            # Sleek vertical accent bar for editorial / career playbooks
+            draw.rounded_rectangle([96, y + 24, 108, y + card_h - 24], radius=6, fill=pal["accent"])
+            text_x = 136
+            wrap_w = width - 236
+        else:
+            # Number badge for technical blueprints
+            badge_size = 52
+            bx, by = 96, y + (card_h - badge_size) // 2
+            draw.rounded_rectangle([bx, by, bx + badge_size, by + badge_size], radius=12, fill=pal["accent"])
+            num_str = str(idx + 1)
+            nb = draw.textbbox((0, 0), num_str, font=f_num)
+            nw, nh = nb[2] - nb[0], nb[3] - nb[1]
+            draw.text((bx + (badge_size - nw) // 2, by + (badge_size - nh) // 2 - 4), num_str, fill=pal["badge_text"], font=f_num)
+            text_x = 172
+            wrap_w = width - 270
 
         # Point text
-        wrapped = wrap_text(draw, pt, f_point, width - 270)[:3]
+        wrapped = wrap_text(draw, pt, f_point, wrap_w)[:3]
         line_h = 34
         total_txt_h = len(wrapped) * line_h
         ty = y + (card_h - total_txt_h) // 2
         for line in wrapped:
-            draw.text((172, ty), line, fill=pal["text"], font=f_point)
+            draw.text((text_x, ty), line, fill=pal["text"], font=f_point)
             ty += line_h
 
         y += card_h + gap

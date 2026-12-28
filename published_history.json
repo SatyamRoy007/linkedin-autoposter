@@ -763,5 +763,19 @@
     "topic": "Boring Technology is Your Greatest Advantage (Hiring & Mentorship - Part 6)",
     "slot": "Evening (Workplace Narrative & Lessons)",
     "response": "{\"id\":\"urn:li:share:7542943262358142976\"}"
+  },
+  {
+    "id": "post_u_049",
+    "published_at": "2026-12-28T17:20:11.198055+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Tool-Use Guardrails for Production AI Agents",
+    "slot": "Daily Visual Blueprint (09:00 AM)",
+    "tagged_companies": [
+      "OpenAI",
+      "Anthropic",
+      "NVIDIA"
+    ],
+    "media_format": "PDF_CAROUSEL",
+    "response": "{\"id\": \"urn:li:ugcPost:7543282146061340673\"}"
   }
 ]

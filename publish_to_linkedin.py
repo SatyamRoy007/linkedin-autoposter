@@ -10,9 +10,11 @@ Publishes 1 high-impact visual post/day to LinkedIn for Akhil Roy.
 
 import os
 import sys
+import time
 import json
 import tempfile
 import urllib.request
+import urllib.parse
 import urllib.error
 from datetime import datetime, timedelta, timezone
 
@@ -202,6 +204,36 @@ def upload_pdf_carousel(pdf_path, access_token, person_urn):
     return None
 
 
+def wait_for_document_ready(doc_urn, access_token, timeout_sec=45):
+    """Poll LinkedIn /rest/documents until status == AVAILABLE so carousel renders immediately on feed."""
+    encoded_urn = urllib.parse.quote(doc_urn, safe="")
+    url = f"https://api.linkedin.com/rest/documents/{encoded_urn}"
+    deadline = time.time() + timeout_sec
+    while time.time() < deadline:
+        req = urllib.request.Request(
+            url,
+            headers={
+                "Authorization": f"Bearer {access_token}",
+                "X-Restli-Protocol-Version": "2.0.0",
+                "Linkedin-Version": LINKEDIN_REST_VERSION,
+            },
+        )
+        try:
+            with urllib.request.urlopen(req) as resp:
+                info = json.loads(resp.read().decode("utf-8"))
+                status = info.get("status", "")
+                if status == "AVAILABLE":
+                    return True
+                if status in ("PROCESSING_FAILED", "FAILED"):
+                    log(f"Document processing failed with status: {status}")
+                    return False
+        except Exception as e:
+            log(f"Waiting for document ready ({e})...")
+        time.sleep(3)
+    log("Document polling timed out before AVAILABLE; falling back to 4:5 PNG.")
+    return False
+
+
 def publish_rest_document_post(text, doc_urn, doc_title, access_token, person_urn):
     """Publish a multi-slide swipeable PDF carousel via POST /rest/posts."""
     url = "https://api.linkedin.com/rest/posts"
@@ -334,8 +366,8 @@ def publish_via_linkedin_api(post, access_token, person_urn):
         try:
             generate_carousel_pdf(post, tmp_pdf)
             doc_urn = upload_pdf_carousel(tmp_pdf, access_token, person_urn)
-            if doc_urn:
-                log(f"Uploaded 6-slide PDF carousel document: {doc_urn}")
+            if doc_urn and wait_for_document_ready(doc_urn, access_token):
+                log(f"Uploaded & verified AVAILABLE 6-slide PDF carousel: {doc_urn}")
                 ok, code, body = publish_rest_document_post(text, doc_urn, media_title, access_token, person_urn)
                 if ok:
                     return True, body, "PDF_CAROUSEL"

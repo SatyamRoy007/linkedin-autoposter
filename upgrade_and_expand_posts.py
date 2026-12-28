@@ -99,27 +99,41 @@ final_posts = []
 published_texts = set()
 max_published_day = 0
 
+published_titles = set()
 for p in old_db:
     if p["id"] in published_ids:
         final_posts.append(p)
         published_texts.add(p["full_text"])
+        published_titles.add(p.get("base_title") or p.get("topic") or "")
         if p.get("day_number", 0) > max_published_day:
             max_published_day = p["day_number"]
 
 # Interleave 100% unique TECH and CAREER posts -> 1 high-impact visual post per day!
+# Skip any already-published title (like post_u_049 published 2026-12-28).
 interleaved = []
 t_idx, c_idx = 0, 0
 while t_idx < len(UNIQUE_TECH_POSTS) or c_idx < len(UNIQUE_CAREER_POSTS):
-    if t_idx < len(UNIQUE_TECH_POSTS):
-        interleaved.append(("blueprint", UNIQUE_TECH_POSTS[t_idx]))
-        t_idx += 1
     if c_idx < len(UNIQUE_CAREER_POSTS):
-        interleaved.append(("editorial", UNIQUE_CAREER_POSTS[c_idx]))
+        row = UNIQUE_CAREER_POSTS[c_idx]
         c_idx += 1
+        if row[2] not in published_titles:
+            interleaved.append(("editorial", row))
+    if t_idx < len(UNIQUE_TECH_POSTS):
+        row = UNIQUE_TECH_POSTS[t_idx]
+        t_idx += 1
+        if row[2] not in published_titles:
+            interleaved.append(("blueprint", row))
 
-start_upcoming_date = datetime(2026, 12, 28)
+start_upcoming_date = datetime(2026, 12, 29)
 used_texts = set(published_texts)
 used_bullets = set()
+
+CAROUSEL_TEASES = [
+    "Swipe through the 6-slide blueprint below — Slide 5 covers the mistake most teams catch too late.",
+    "I broke down all 4 steps in this 6-slide guide — save Slide 6 for your next sprint review.",
+    "Swipe right for the 6-slide breakdown (Slide 4 alone saves hours of debugging).",
+    "Walk through the 6-slide playbook below — Slide 3 is where most production setups fail.",
+]
 
 for idx, (card_style, row) in enumerate(interleaved):
     day_num = max_published_day + 1 + idx
@@ -129,23 +143,26 @@ for idx, (card_style, row) in enumerate(interleaved):
     comp_sets = COMPANY_GROUPS[cg]
     companies = comp_sets[idx % len(comp_sets)]
     company_names = [c[0] for c in companies]
-    company_hashtags = [c[1] for c in companies]
+    company_hashtags = [c[1] for c in companies[:2]]
+    primary_topic_tag = base_tags.split()[0] if base_tags.split() else "#Tech"
     company_mentions = [
         {"name": cname, "urn": VERIFIED_URNS[cname]}
         for cname in company_names
         if cname in VERIFIED_URNS
     ]
 
+    bridge = COMPANY_BRIDGES[idx % len(COMPANY_BRIDGES)].format(c=", ".join(company_names))
+    all_hashtags = f"{primary_topic_tag} {' '.join(company_hashtags)}"
+
     if card_style == "blueprint":
-        bullets_block = "\n".join(f"{i+1}. {pt}" for i, pt in enumerate(pts))
-        slot_label = "Daily Visual Blueprint (09:00 AM)"
+        # Short curiosity-driven caption so readers swipe the 6-slide PDF carousel!
+        tease = CAROUSEL_TEASES[idx % len(CAROUSEL_TEASES)]
+        slot_label = "Daily 6-Slide PDF Carousel (09:00 AM)"
+        full_text = f"{hook}\n\n{tease}\n\n{bridge}\n\n{cta}\n\n{all_hashtags}"
     else:
         bullets_block = "\n".join(f"→ {pt}" for pt in pts)
-        slot_label = "Daily Visual Playbook (09:00 AM)"
-
-    bridge = COMPANY_BRIDGES[idx % len(COMPANY_BRIDGES)].format(c=", ".join(company_names))
-    all_hashtags = f"{base_tags} {' '.join(company_hashtags)}"
-    full_text = f"{hook}\n\n{bullets_block}\n\n{bridge}\n\n{cta}\n\n{all_hashtags}"
+        slot_label = "Daily 4:5 Visual Playbook (09:00 AM)"
+        full_text = f"{hook}\n\n{bullets_block}\n\n{bridge}\n\n{cta}\n\n{all_hashtags}"
 
     assert full_text not in used_texts, f"Duplicate full_text at {title}"
     used_texts.add(full_text)

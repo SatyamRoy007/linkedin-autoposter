@@ -128,8 +128,8 @@ html_content = f"""<!DOCTYPE html>
       <button class="filter-btn active" data-filter="All" onclick="filterPosts('All')">All {total_days} Days ({len(posts)} Posts)</button>
       <button class="filter-btn" data-filter="LIVE" onclick="filterPosts('LIVE')">✅ Live ({live_count})</button>
       <button class="filter-btn" data-filter="QUEUED" onclick="filterPosts('QUEUED')">⏳ Queued ({remaining_count})</button>
-      <button class="filter-btn" data-filter="Blueprint" onclick="filterPosts('Blueprint')">🖼️ Tech Blueprints</button>
-      <button class="filter-btn" data-filter="Playbook" onclick="filterPosts('Playbook')">📖 Career Playbooks</button>
+      <button class="filter-btn" data-filter="Carousel" onclick="filterPosts('Carousel')">📑 6-Slide Carousels</button>
+      <button class="filter-btn" data-filter="Playbook" onclick="filterPosts('Playbook')">🖼️ 4:5 Visual Playbooks</button>
       <button class="filter-btn" data-filter="AI" onclick="filterPosts('AI')">AI &amp; Agents</button>
       <button class="filter-btn" data-filter="IT" onclick="filterPosts('IT')">IT &amp; Enterprise</button>
       <button class="filter-btn" data-filter="Cloud" onclick="filterPosts('Cloud')">Cloud &amp; DevOps</button>
@@ -297,7 +297,7 @@ html_content = f"""<!DOCTYPE html>
         filtered = filtered.filter(p => historyById.has(p.id));
       }} else if (currentFilter === 'QUEUED') {{
         filtered = filtered.filter(p => !historyById.has(p.id));
-      }} else if (currentFilter === 'Blueprint' || currentFilter === 'Playbook') {{
+      }} else if (currentFilter === 'Carousel' || currentFilter === 'Playbook') {{
         filtered = filtered.filter(p => p.slot.includes(currentFilter));
       }} else if (currentFilter !== 'All') {{
         const cf = currentFilter.toLowerCase();

@@ -113,16 +113,16 @@ for p in old_db:
 interleaved = []
 t_idx, c_idx = 0, 0
 while t_idx < len(UNIQUE_TECH_POSTS) or c_idx < len(UNIQUE_CAREER_POSTS):
-    if c_idx < len(UNIQUE_CAREER_POSTS):
-        row = UNIQUE_CAREER_POSTS[c_idx]
-        c_idx += 1
-        if row[2] not in published_titles:
-            interleaved.append(("editorial", row))
     if t_idx < len(UNIQUE_TECH_POSTS):
         row = UNIQUE_TECH_POSTS[t_idx]
         t_idx += 1
         if row[2] not in published_titles:
             interleaved.append(("blueprint", row))
+    if c_idx < len(UNIQUE_CAREER_POSTS):
+        row = UNIQUE_CAREER_POSTS[c_idx]
+        c_idx += 1
+        if row[2] not in published_titles:
+            interleaved.append(("editorial", row))
 
 start_upcoming_date = datetime(2026, 12, 29)
 used_texts = set(published_texts)

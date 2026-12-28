@@ -4,7 +4,9 @@ import os
 from datetime import datetime, timedelta
 
 from data_tech_posts import UNIQUE_TECH_POSTS
+from data_tech_extra import UNIQUE_TECH_EXTRA
 from data_career_posts import UNIQUE_CAREER_POSTS
+from data_career_extra import UNIQUE_CAREER_EXTRA
 
 CLOUD_DIR = r"C:\Users\Satyam\.gemini\antigravity\scratch\linkedin-cloud-poster"
 LOCAL_DIR = r"C:\Users\Satyam\.gemini\antigravity\scratch\linkedin-poster"
@@ -81,6 +83,13 @@ COMPANY_BRIDGES = [
     "Keep this checklist handy across teams working with {c}.",
 ]
 
+CAROUSEL_TEASES = [
+    "Swipe through the 6-slide blueprint below — Slide 5 covers the mistake most teams catch too late.",
+    "I broke down all 4 steps in this 6-slide guide — save Slide 6 for your next sprint review.",
+    "Swipe right for the 6-slide breakdown (Slide 4 alone saves hours of debugging).",
+    "Walk through the 6-slide playbook below — Slide 3 is where most production setups fail.",
+]
+
 with open(os.path.join(CLOUD_DIR, "posts_database.json"), "r", encoding="utf-8") as f:
     old_db = json.load(f)
 with open(os.path.join(CLOUD_DIR, "published_history.json"), "r", encoding="utf-8") as f:
@@ -97,9 +106,9 @@ published_ids = set(merged_by_id.keys())
 
 final_posts = []
 published_texts = set()
+published_titles = set()
 max_published_day = 0
 
-published_titles = set()
 for p in old_db:
     if p["id"] in published_ids:
         final_posts.append(p)
@@ -108,38 +117,31 @@ for p in old_db:
         if p.get("day_number", 0) > max_published_day:
             max_published_day = p["day_number"]
 
-# Interleave 100% unique TECH and CAREER posts -> 1 high-impact visual post per day!
-# Skip any already-published title (like post_u_049 published 2026-12-28).
-interleaved = []
-t_idx, c_idx = 0, 0
-while t_idx < len(UNIQUE_TECH_POSTS) or c_idx < len(UNIQUE_CAREER_POSTS):
-    if t_idx < len(UNIQUE_TECH_POSTS):
-        row = UNIQUE_TECH_POSTS[t_idx]
-        t_idx += 1
-        if row[2] not in published_titles:
-            interleaved.append(("blueprint", row))
-    if c_idx < len(UNIQUE_CAREER_POSTS):
-        row = UNIQUE_CAREER_POSTS[c_idx]
-        c_idx += 1
-        if row[2] not in published_titles:
-            interleaved.append(("editorial", row))
+# Combine and deduplicate TECH and CAREER banks
+all_tech = []
+seen_titles = set(published_titles)
+for row in UNIQUE_TECH_POSTS + UNIQUE_TECH_EXTRA:
+    if row[2] not in seen_titles:
+        seen_titles.add(row[2])
+        all_tech.append(row)
 
+all_career = []
+for row in UNIQUE_CAREER_POSTS + UNIQUE_CAREER_EXTRA:
+    if row[2] not in seen_titles:
+        seen_titles.add(row[2])
+        all_career.append(row)
+
+print(f"Available unique TECH: {len(all_tech)} | CAREER: {len(all_career)}")
+assert len(all_tech) >= 365 and len(all_career) >= 365, "Need at least 365 unique posts per slot!"
+
+TARGET_DAYS = 365
 start_upcoming_date = datetime(2026, 12, 29)
 used_texts = set(published_texts)
 used_bullets = set()
 
-CAROUSEL_TEASES = [
-    "Swipe through the 6-slide blueprint below — Slide 5 covers the mistake most teams catch too late.",
-    "I broke down all 4 steps in this 6-slide guide — save Slide 6 for your next sprint review.",
-    "Swipe right for the 6-slide breakdown (Slide 4 alone saves hours of debugging).",
-    "Walk through the 6-slide playbook below — Slide 3 is where most production setups fail.",
-]
 
-for idx, (card_style, row) in enumerate(interleaved):
-    day_num = max_published_day + 1 + idx
-    date_str = (start_upcoming_date + timedelta(days=idx)).strftime("%Y-%m-%d")
+def make_entry(pid, day_num, date_str, time_label, card_style, row, idx):
     pillar, cg, title, hook, pts, cta, base_tags = row
-
     comp_sets = COMPANY_GROUPS[cg]
     companies = comp_sets[idx % len(comp_sets)]
     company_names = [c[0] for c in companies]
@@ -155,26 +157,25 @@ for idx, (card_style, row) in enumerate(interleaved):
     all_hashtags = f"{primary_topic_tag} {' '.join(company_hashtags)}"
 
     if card_style == "blueprint":
-        # Short curiosity-driven caption so readers swipe the 6-slide PDF carousel!
         tease = CAROUSEL_TEASES[idx % len(CAROUSEL_TEASES)]
-        slot_label = "Daily 6-Slide PDF Carousel (09:00 AM)"
+        slot_label = "Slot 1: 6-Slide PDF Carousel (04:07 PM IST)"
         full_text = f"{hook}\n\n{tease}\n\n{bridge}\n\n{cta}\n\n{all_hashtags}"
     else:
         bullets_block = "\n".join(f"→ {pt}" for pt in pts)
-        slot_label = "Daily 4:5 Visual Playbook (09:00 AM)"
+        slot_label = "Slot 2: 4:5 Story Playbook (11:37 PM IST)"
         full_text = f"{hook}\n\n{bullets_block}\n\n{bridge}\n\n{cta}\n\n{all_hashtags}"
 
     assert full_text not in used_texts, f"Duplicate full_text at {title}"
     used_texts.add(full_text)
     for pt in pts:
-        assert pt not in used_bullets, f"Duplicate bullet detected: {pt}"
+        assert pt not in used_bullets, f"Duplicate bullet at {title}: {pt}"
         used_bullets.add(pt)
 
-    final_posts.append({
-        "id": f"post_u_{day_num:03d}",
+    return {
+        "id": pid,
         "day_number": day_num,
         "date": date_str,
-        "time": "09:00 AM",
+        "time": time_label,
         "slot": slot_label,
         "card_style": card_style,
         "attach_image": True,
@@ -187,12 +188,25 @@ for idx, (card_style, row) in enumerate(interleaved):
         "company_mentions": company_mentions,
         "full_text": full_text,
         "hashtags": all_hashtags,
-    })
+    }
+
+
+for idx in range(TARGET_DAYS):
+    day_num = max_published_day + 1 + idx
+    date_str = (start_upcoming_date + timedelta(days=idx)).strftime("%Y-%m-%d")
+
+    # Slot 1 (10:37 UTC = 04:07 PM IST): 6-Slide PDF Carousel (Tech/AI/Cloud/IT/Sales)
+    final_posts.append(
+        make_entry(f"post_m_{day_num:03d}", day_num, date_str, "04:07 PM IST", "blueprint", all_tech[idx], idx)
+    )
+    # Slot 2 (18:07 UTC = 11:37 PM IST): 4:5 Visual Playbook (Career/Story/Leadership/MBA)
+    final_posts.append(
+        make_entry(f"post_e_{day_num:03d}", day_num, date_str, "11:37 PM IST", "editorial", all_career[idx], idx)
+    )
 
 upcoming = [p for p in final_posts if p["id"] not in published_ids]
-assert len({p["full_text"] for p in upcoming}) == len(upcoming)
-assert all(p.get("attach_image") is True for p in upcoming)
-assert all(p.get("tagged_companies") for p in upcoming)
+assert len(upcoming) == 730
+assert len({p["full_text"] for p in upcoming}) == 730
 
 merged_history_list = sorted(merged_by_id.values(), key=lambda x: x.get("published_at", ""))
 
@@ -203,13 +217,13 @@ for target_dir in (CLOUD_DIR, LOCAL_DIR):
         json.dump(merged_history_list, f, indent=2, ensure_ascii=False)
     with open(os.path.join(target_dir, "schedule_ready.csv"), "w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)
-        writer.writerow(["ID", "Day", "Date", "Time", "Slot", "Pillar", "Topic", "TaggedCompanies", "ImageCard", "FullText", "Hashtags"])
+        writer.writerow(["ID", "Day", "Date", "Time", "Slot", "Pillar", "Topic", "TaggedCompanies", "ImageOrCarousel", "FullText", "Hashtags"])
         for p in final_posts:
+            fmt = "6-Slide PDF" if p.get("card_style") == "blueprint" else ("4:5 PNG" if p.get("attach_image") else "Text")
             writer.writerow([
                 p["id"], p["day_number"], p["date"], p["time"], p["slot"],
                 p["pillar"], p["topic"], ", ".join(p.get("tagged_companies", [])),
-                "YES" if p.get("attach_image") else "NO",
-                p["full_text"], p["hashtags"]
+                fmt, p["full_text"], p["hashtags"]
             ])
 
-print(f"SUCCESS: {len(upcoming)} completely unique visual posts generated (0 repeated bullets, 100% image cards, 1 post/day). Total DB: {len(final_posts)}")
+print(f"SUCCESS: 365 days x 2/day = {len(upcoming)} unique visual posts queued! Total DB: {len(final_posts)}")

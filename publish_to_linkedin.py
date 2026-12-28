@@ -28,7 +28,7 @@ LOG_FILE = os.path.join(DIR, "posting_log.txt")
 
 DEFAULT_PERSON_URN = "urn:li:person:uqUMMW_vWb"
 IST = timezone(timedelta(hours=5, minutes=30))
-COOLDOWN_HOURS = 16
+COOLDOWN_HOURS = 5.5
 LINKEDIN_REST_VERSION = "202611"
 
 
@@ -111,8 +111,10 @@ def check_guards(force=False):
         return True
 
     now_ist = datetime.now(IST)
-    if now_ist.hour < 7 or now_ist.hour >= 23:
-        log(f"Skipping run: current time {now_ist.strftime('%H:%M IST')} is outside peak window (07:00-22:59 IST).")
+    # Allow both proven peak slots (~04:07 PM IST and ~11:37 PM IST / 12:15 AM IST US overlap);
+    # only block dead overnight hours 02:00 - 06:59 IST.
+    if 2 <= now_ist.hour < 7:
+        log(f"Skipping run: current time {now_ist.strftime('%H:%M IST')} is in dead overnight window (02:00-06:59 IST).")
         return False
 
     history = load_history()

@@ -101,7 +101,7 @@ html_content = f"""<!DOCTYPE html>
       <span class="updated-badge">Updated: {updated_at}</span>
     </h1>
     <p style="color: var(--subtext); margin-top: 4px;">
-      Publishing 1 high-impact 4:5 visual post daily via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (~08:47 AM IST) — 0% repetition, 100% visual cards, domain-matched company tags.
+      Publishing 2 visual posts daily via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (04:07 PM &amp; 11:37 PM IST) — 6-Slide PDF Carousels + 4:5 Story Playbooks, 0% repetition, domain-matched company tags.
     </p>
 
     <div class="stats-grid">

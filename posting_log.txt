@@ -2133,3 +2133,21 @@ What helped you move from invisible execution to visible impact?
 [2026-12-29 23:46:19 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-29 23:46:21 IST] Uploaded 4:5 infographic image asset: urn:li:digitalmediaAsset:D4D22AQEQjwobRPpNSg
 [2026-12-29 23:46:22 IST] ✅ Post successfully published live on LinkedIn! (Format: IMAGE_4x5)
+[2026-12-30 04:55:00 IST] ============================================================
+[2026-12-30 04:55:00 IST] Target Post ID: post_m_051 | Day 51 | Slot 1: 6-Slide PDF Carousel (04:07 PM IST)
+[2026-12-30 04:55:00 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-30 04:55:00 IST] Topic: Building an LLM Eval Suite Before Prompt Tweaks
+[2026-12-30 04:55:00 IST] Tagged Companies: Google DeepMind, Hugging Face, Microsoft
+[2026-12-30 04:55:00 IST] --------------------------------------------------
+[2026-12-30 04:55:00 IST] One 'tiny' prompt tweak silently broke 19% of our JSON outputs in production last year.
+That 4-hour rollback taught us to build an eval suite in one afternoon:
+
+I broke down all 4 steps in this 6-slide guide — save Slide 6 for your next sprint review.
+
+Worth bookmarking if you build with or follow teams at Google DeepMind, Hugging Face, Microsoft.
+
+How do you catch silent prompt regressions before users notice?
+
+#LLMOps #GoogleDeepMind #HuggingFace
+[2026-12-30 04:55:00 IST] --------------------------------------------------
+[2026-12-30 04:55:00 IST] Skipping run: current time 04:55 IST is in dead overnight window (02:00-06:59 IST).

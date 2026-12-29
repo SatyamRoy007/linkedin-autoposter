@@ -791,5 +791,19 @@
     ],
     "media_format": "PDF_CAROUSEL",
     "response": "{\"id\": \"urn:li:ugcPost:7543492237897179136\"}"
+  },
+  {
+    "id": "post_e_050",
+    "published_at": "2026-12-29T23:46:22.283467+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why Quiet Hard Work Rarely Triggers Promotions",
+    "slot": "Slot 2: 4:5 Story Playbook (11:37 PM IST)",
+    "tagged_companies": [
+      "Google",
+      "Microsoft",
+      "Atlassian"
+    ],
+    "media_format": "IMAGE_4x5",
+    "response": "{\"id\":\"urn:li:share:7543741717468971008\"}"
   }
 ]

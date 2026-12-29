@@ -2110,3 +2110,26 @@ Are you running pure vector search or hybrid retrieval in production?
 [2026-12-29 07:14:56 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-29 07:15:00 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQFOBekyDvb-Dw
 [2026-12-29 07:15:01 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)
+[2026-12-29 23:46:19 IST] ============================================================
+[2026-12-29 23:46:19 IST] Target Post ID: post_e_050 | Day 50 | Slot 2: 4:5 Story Playbook (11:37 PM IST)
+[2026-12-29 23:46:19 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-29 23:46:19 IST] Topic: Why Quiet Hard Work Rarely Triggers Promotions
+[2026-12-29 23:46:19 IST] Tagged Companies: Google, Microsoft, Atlassian
+[2026-12-29 23:46:19 IST] --------------------------------------------------
+[2026-12-29 23:46:19 IST] I watched two engineers with the same coding speed get treated completely differently at review time: one got promoted in 14 months, the other stayed flat for 3 years.
+The difference wasn't Jira velocity—it was visible leverage:
+
+→ Summarize quarterly wins in business numbers: revenue protected, latency cut, hours saved.
+→ Volunteer to solve ambiguous cross-team problems nobody wants to own.
+→ Write concise 1-page RFCs and architecture notes leadership can share upward.
+→ Help teammates ship faster—multipliers get sponsored in calibration rooms.
+
+Relevant across ecosystems like Google, Microsoft, Atlassian.
+
+What helped you move from invisible execution to visible impact?
+
+#CareerGrowth #Google #Microsoft
+[2026-12-29 23:46:19 IST] --------------------------------------------------
+[2026-12-29 23:46:19 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-29 23:46:21 IST] Uploaded 4:5 infographic image asset: urn:li:digitalmediaAsset:D4D22AQEQjwobRPpNSg
+[2026-12-29 23:46:22 IST] ✅ Post successfully published live on LinkedIn! (Format: IMAGE_4x5)

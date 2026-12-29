@@ -777,5 +777,19 @@
     ],
     "media_format": "PDF_CAROUSEL",
     "response": "{\"id\": \"urn:li:ugcPost:7543282146061340673\"}"
+  },
+  {
+    "id": "post_m_050",
+    "published_at": "2026-12-29T07:15:01.175338+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why Hybrid Search Beats Pure Vector RAG",
+    "slot": "Slot 1: 6-Slide PDF Carousel (04:07 PM IST)",
+    "tagged_companies": [
+      "OpenAI",
+      "Anthropic",
+      "NVIDIA"
+    ],
+    "media_format": "PDF_CAROUSEL",
+    "response": "{\"id\": \"urn:li:ugcPost:7543492237897179136\"}"
   }
 ]

@@ -2090,3 +2090,23 @@ Which guardrail does your AI agent stack enforce at the tool boundary?
 [2026-12-28 17:20:10 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-28 17:20:10 IST] Uploaded 6-slide PDF carousel document: urn:li:document:D4D10AQEy3A4SV_VgUA
 [2026-12-28 17:20:11 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)
+[2026-12-29 07:14:56 IST] ============================================================
+[2026-12-29 07:14:56 IST] Target Post ID: post_m_050 | Day 50 | Slot 1: 6-Slide PDF Carousel (04:07 PM IST)
+[2026-12-29 07:14:56 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-29 07:14:56 IST] Topic: Why Hybrid Search Beats Pure Vector RAG
+[2026-12-29 07:14:56 IST] Tagged Companies: OpenAI, Anthropic, NVIDIA
+[2026-12-29 07:14:56 IST] --------------------------------------------------
+[2026-12-29 07:14:56 IST] We chased an AI search accuracy bug for 3 weeks before noticing vector embeddings couldn't match exact SKU IDs.
+Switching to hybrid retrieval fixed 38% of failed queries overnight:
+
+Swipe through the 6-slide blueprint below — Slide 5 covers the mistake most teams catch too late.
+
+Relevant across ecosystems like OpenAI, Anthropic, NVIDIA.
+
+Are you running pure vector search or hybrid retrieval in production?
+
+#RAG #OpenAI #Anthropic
+[2026-12-29 07:14:56 IST] --------------------------------------------------
+[2026-12-29 07:14:56 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-29 07:15:00 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQFOBekyDvb-Dw
+[2026-12-29 07:15:01 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)

@@ -2,15 +2,19 @@ name: LinkedIn 24/7 Cloud Auto-Poster
 
 on:
   schedule:
-    # Proven peak global reach windows from Dec 22-25 analytics:
-    # Slot 1: 04:07 PM IST (10:37 UTC) - India afternoon + Europe + US East wake-up (6-Slide PDF Carousel)
+    # 4 visual posts daily on GitHub Actions (2 old slots + 2 Dec 22-25 peak slots):
+    # Slot 1: 09:01 AM IST (03:31 UTC) - Old Morning slot (6-Slide PDF Carousel)
+    - cron: '31 3 * * *'
+    # Slot 2: 04:07 PM IST (10:37 UTC) - New Peak Afternoon slot (4:5 Story Playbook)
     - cron: '37 10 * * *'
-    # Slot 2: 11:37 PM IST (18:07 UTC) - US East Coast afternoon + Silicon Valley morning (4:5 Story Playbook)
+    # Slot 3: 05:33 PM IST (12:03 UTC) - Old Evening slot (6-Slide PDF Carousel)
+    - cron: '3 12 * * *'
+    # Slot 4: 11:37 PM IST (18:07 UTC) - New Peak Night slot (4:5 Story Playbook)
     - cron: '7 18 * * *'
   workflow_dispatch:
     inputs:
       force:
-        description: 'Bypass 5.5h cooldown / dead-hours guard'
+        description: 'Bypass 1.25h cooldown / dead-hours guard'
         required: false
         default: 'false'
 

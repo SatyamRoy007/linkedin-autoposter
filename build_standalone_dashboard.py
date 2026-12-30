@@ -101,7 +101,7 @@ html_content = f"""<!DOCTYPE html>
       <span class="updated-badge">Updated: {updated_at}</span>
     </h1>
     <p style="color: var(--subtext); margin-top: 4px;">
-      Publishing 2 visual posts daily via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (04:07 PM &amp; 11:37 PM IST) — 6-Slide PDF Carousels + 4:5 Story Playbooks, 0% repetition, domain-matched company tags.
+      Publishing 4 visual posts daily via GitHub Actions to <a class="profile-link" href="https://www.linkedin.com/in/akhil-roy-bb0908234/" target="_blank">linkedin.com/in/akhil-roy-bb0908234 ↗</a> (09:01 AM, 04:07 PM, 05:33 PM &amp; 11:37 PM IST) — 2x 6-Slide PDF Carousels + 2x 4:5 Story Playbooks, 0% repetition, domain-matched company tags.
     </p>
 
     <div class="stats-grid">
@@ -204,7 +204,7 @@ html_content = f"""<!DOCTYPE html>
       container.innerHTML = posts.map(p => {{
         const record = historyById.get(p.id);
         const isLive = Boolean(record);
-        const isMorning = p.slot.includes('Morning') || p.slot.includes('Blueprint') || p.slot.includes('09:00');
+        const isMorning = p.slot.includes('Morning') || p.slot.includes('Blueprint') || p.slot.includes('09:0') || p.slot.includes('Carousel');
         const pillClass = isMorning ? 'slot-morning' : 'slot-evening';
         const cardClass = isLive ? 'published' : 'queued';
         const timeIcon = p.attach_image ? '🖼️' : (isMorning ? '🌅' : '🌇');

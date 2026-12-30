@@ -1,11 +1,11 @@
 """
 LinkedIn Auto-Poster Script (Cloud & Local)
 --------------------------------------------
-Publishes 1 high-impact visual post/day to LinkedIn for Akhil Roy.
-- Technical Blueprints -> 6-slide swipeable 1080x1350 PDF Carousel via /rest/documents + /rest/posts
+Publishes 4 high-impact visual posts/day to LinkedIn for Akhil Roy via GitHub Actions:
+- 2 x 6-slide swipeable 1080x1350 PDF Carousels (09:01 AM & 05:33 PM IST) via /rest/documents + /rest/posts
   (with automatic fallback to 4:5 PNG image via /v2/ugcPosts if REST document upload fails).
-- Career & Leadership Playbooks -> 4:5 (1080x1350) PNG Infographic via /v2/assets + /v2/ugcPosts.
-- Enforces 16h anti-cannibalization cooldown & peak IST window guard (07:00-22:59 IST).
+- 2 x 4:5 (1080x1350) PNG Story Playbooks (04:07 PM & 11:37 PM IST) via /v2/assets + /v2/ugcPosts.
+- Enforces 1.25h collision cooldown & skips dead overnight hours (02:00-06:59 IST).
 """
 
 import os
@@ -28,7 +28,7 @@ LOG_FILE = os.path.join(DIR, "posting_log.txt")
 
 DEFAULT_PERSON_URN = "urn:li:person:uqUMMW_vWb"
 IST = timezone(timedelta(hours=5, minutes=30))
-COOLDOWN_HOURS = 5.5
+COOLDOWN_HOURS = 1.25
 LINKEDIN_REST_VERSION = "202611"
 
 

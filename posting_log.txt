@@ -2212,3 +2212,21 @@ What percentage of your LLM traffic actually needs a frontier model?
 #AIInfrastructure #GoogleDeepMind #HuggingFace
 [2026-12-31 03:58:11 IST] --------------------------------------------------
 [2026-12-31 03:58:11 IST] Skipping run: current time 03:58 IST is in dead overnight window (02:00-06:59 IST).
+[2026-12-31 04:59:22 IST] ============================================================
+[2026-12-31 04:59:22 IST] Target Post ID: post_s3_051 | Day 51 | Slot 3: 6-Slide PDF Carousel (05:33 PM IST - Old Slot)
+[2026-12-31 04:59:22 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-31 04:59:22 IST] Topic: Model Routing: Cutting AI Costs by 62% Without Losing Quality
+[2026-12-31 04:59:22 IST] Tagged Companies: Google DeepMind, Hugging Face, Microsoft
+[2026-12-31 04:59:22 IST] --------------------------------------------------
+[2026-12-31 04:59:22 IST] We cut our monthly LLM API bill by 62% ($4,800/mo saved) in two days without touching answer quality.
+The fix wasn't a new prompt—it was smart model routing:
+
+I broke down all 4 steps in this 6-slide guide — save Slide 6 for your next sprint review.
+
+Worth bookmarking if you build with or follow teams at Google DeepMind, Hugging Face, Microsoft.
+
+What percentage of your LLM traffic actually needs a frontier model?
+
+#AIInfrastructure #GoogleDeepMind #HuggingFace
+[2026-12-31 04:59:22 IST] --------------------------------------------------
+[2026-12-31 04:59:22 IST] Skipping run: current time 04:59 IST is in dead overnight window (02:00-06:59 IST).

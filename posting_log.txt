@@ -2171,3 +2171,26 @@ How do you catch silent prompt regressions before users notice?
 [2026-12-30 12:48:16 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-30 12:48:29 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQGSO8aA0J-dvw
 [2026-12-30 12:48:30 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)
+[2026-12-30 23:26:14 IST] ============================================================
+[2026-12-30 23:26:14 IST] Target Post ID: post_s2_051 | Day 51 | Slot 2: 4:5 Story Playbook (04:07 PM IST - Peak Slot)
+[2026-12-30 23:26:14 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-30 23:26:14 IST] Topic: Transitioning from IT Support to Cloud & AI Engineering
+[2026-12-30 23:26:14 IST] Tagged Companies: Tata Consultancy Services, Infosys, Accenture
+[2026-12-30 23:26:14 IST] --------------------------------------------------
+[2026-12-30 23:26:14 IST] Two years ago, an L2 support engineer on our team automated 40 hours/month of manual log checks using one 90-line Python script.
+Six months later, he moved straight into Cloud & AI engineering without quitting his job:
+
+→ Automate the top 3 repetitive L2 support checks using Python or PowerShell first.
+→ Build two real cloud+AI repos (CI/CD + Terraform + RAG API) instead of idle certificate hoarding.
+→ Turn every complex incident you resolved into a clean architecture write-up.
+→ Shadow internal DevOps or platform teams and volunteer for small automation tickets.
+
+Relevant across ecosystems like Tata Consultancy Services, Infosys, Accenture.
+
+What was the turning point when you pivoted into cloud or AI roles?
+
+#ITCareers #TCS #Infosys
+[2026-12-30 23:26:14 IST] --------------------------------------------------
+[2026-12-30 23:26:14 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-30 23:26:16 IST] Uploaded 4:5 infographic image asset: urn:li:digitalmediaAsset:D4D22AQEhEW2yQRrpZA
+[2026-12-30 23:26:16 IST] ✅ Post successfully published live on LinkedIn! (Format: IMAGE_4x5)

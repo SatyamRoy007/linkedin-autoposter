@@ -819,5 +819,19 @@
     ],
     "media_format": "PDF_CAROUSEL",
     "response": "{\"id\": \"urn:li:ugcPost:7543938552028360704\"}"
+  },
+  {
+    "id": "post_s2_051",
+    "published_at": "2026-12-30T23:26:16.762539+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Transitioning from IT Support to Cloud & AI Engineering",
+    "slot": "Slot 2: 4:5 Story Playbook (04:07 PM IST - Peak Slot)",
+    "tagged_companies": [
+      "Tata Consultancy Services",
+      "Infosys",
+      "Accenture"
+    ],
+    "media_format": "IMAGE_4x5",
+    "response": "{\"id\":\"urn:li:share:7544099051483451395\"}"
   }
 ]

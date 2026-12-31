@@ -2250,3 +2250,26 @@ What percentage of your LLM traffic actually needs a frontier model?
 [2026-12-31 16:56:43 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-31 16:56:47 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQFwDgVOotTevg
 [2026-12-31 16:56:48 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)
+[2026-12-31 23:33:51 IST] ============================================================
+[2026-12-31 23:33:51 IST] Target Post ID: post_s4_051 | Day 51 | Slot 4: 4:5 Story Playbook (11:37 PM IST - Peak Slot)
+[2026-12-31 23:33:51 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2026-12-31 23:33:51 IST] Topic: High-Trust Engineering Management vs Surveillance Culture
+[2026-12-31 23:33:51 IST] Tagged Companies: Tata Consultancy Services, Infosys, Accenture
+[2026-12-31 23:33:51 IST] --------------------------------------------------
+[2026-12-31 23:33:51 IST] Our best team doubled release speed the quarter our manager stopped asking for 9 AM hourly status logs.
+Tracking green Slack dots never prevented a missed deadline—high trust does:
+
+→ Define crystal-clear sprint acceptance criteria upfront and step back.
+→ Protect engineers from mid-sprint executive scope whiplash.
+→ Deliver direct, specific feedback in private within 24 hours—never wait for annual reviews.
+→ Spotlight junior teammates publicly when big launches land.
+
+Worth bookmarking if you build with or follow teams at Tata Consultancy Services, Infosys, Accenture.
+
+What single trait separates your best manager from your worst?
+
+#Leadership #TCS #Infosys
+[2026-12-31 23:33:51 IST] --------------------------------------------------
+[2026-12-31 23:33:51 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2026-12-31 23:33:52 IST] Uploaded 4:5 infographic image asset: urn:li:digitalmediaAsset:D4D22AQH9_XG1ygHimw
+[2026-12-31 23:33:53 IST] ✅ Post successfully published live on LinkedIn! (Format: IMAGE_4x5)

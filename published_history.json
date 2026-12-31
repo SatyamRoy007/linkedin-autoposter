@@ -861,5 +861,19 @@
     ],
     "media_format": "IMAGE_4x5",
     "response": "{\"id\":\"urn:li:share:7544463354388541440\"}"
+  },
+  {
+    "id": "post_s1_052",
+    "published_at": "2027-01-01T01:09:45.411029+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why 80% of Enterprise AI Pilots Stall After Demo Day",
+    "slot": "Slot 1: 6-Slide PDF Carousel (09:01 AM IST - Old Slot)",
+    "tagged_companies": [
+      "Accenture",
+      "Capgemini",
+      "Microsoft"
+    ],
+    "media_format": "PDF_CAROUSEL",
+    "response": "{\"id\": \"urn:li:ugcPost:7544487480151162880\"}"
   }
 ]

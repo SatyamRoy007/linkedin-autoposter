@@ -2273,3 +2273,23 @@ What single trait separates your best manager from your worst?
 [2026-12-31 23:33:51 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2026-12-31 23:33:52 IST] Uploaded 4:5 infographic image asset: urn:li:digitalmediaAsset:D4D22AQH9_XG1ygHimw
 [2026-12-31 23:33:53 IST] ✅ Post successfully published live on LinkedIn! (Format: IMAGE_4x5)
+[2027-01-01 01:09:40 IST] ============================================================
+[2027-01-01 01:09:40 IST] Target Post ID: post_s1_052 | Day 52 | Slot 1: 6-Slide PDF Carousel (09:01 AM IST - Old Slot)
+[2027-01-01 01:09:40 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2027-01-01 01:09:40 IST] Topic: Why 80% of Enterprise AI Pilots Stall After Demo Day
+[2027-01-01 01:09:40 IST] Tagged Companies: Accenture, Capgemini, Microsoft
+[2027-01-01 01:09:40 IST] --------------------------------------------------
+[2027-01-01 01:09:40 IST] A weekend chatbot demo wins applause on Friday, then sits frozen for 9 months in IT security review.
+Here is what actually gets enterprise AI past InfoSec:
+
+Swipe right for the 6-slide breakdown (Slide 4 alone saves hours of debugging).
+
+Solid playbook for engineers and leads at orgs like Accenture, Capgemini, Microsoft.
+
+What is the biggest blocker taking enterprise AI from PoC to production?
+
+#EnterpriseAI #Accenture #Capgemini
+[2027-01-01 01:09:40 IST] --------------------------------------------------
+[2027-01-01 01:09:40 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2027-01-01 01:09:44 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQF1nDJwY8-juw
+[2027-01-01 01:09:45 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)

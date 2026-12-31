@@ -833,5 +833,19 @@
     ],
     "media_format": "IMAGE_4x5",
     "response": "{\"id\":\"urn:li:share:7544099051483451395\"}"
+  },
+  {
+    "id": "post_s3_051",
+    "published_at": "2026-12-31T16:56:48.208007+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Model Routing: Cutting AI Costs by 62% Without Losing Quality",
+    "slot": "Slot 3: 6-Slide PDF Carousel (05:33 PM IST - Old Slot)",
+    "tagged_companies": [
+      "Google DeepMind",
+      "Hugging Face",
+      "Microsoft"
+    ],
+    "media_format": "PDF_CAROUSEL",
+    "response": "{\"id\": \"urn:li:ugcPost:7544363424475156480\"}"
   }
 ]

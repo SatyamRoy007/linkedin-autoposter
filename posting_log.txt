@@ -2357,3 +2357,24 @@ How are you managing multi-turn context without blowing token limits?
 [2027-01-01 23:58:15 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2027-01-01 23:58:19 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQFEim9xLcEi4g
 [2027-01-01 23:58:19 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)
+[2027-01-02 01:06:38 IST] ============================================================
+[2027-01-02 01:06:38 IST] Target Post ID: post_s4_052 | Day 52 | Slot 4: 4:5 Story Playbook (11:37 PM IST - Peak Slot)
+[2027-01-02 01:06:38 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2027-01-02 01:06:38 IST] Topic: Pitching Technical Debt Fixes So Non-Tech Leaders Say Yes
+[2027-01-02 01:06:38 IST] Tagged Companies: Infosys, Cognizant, Tata Consultancy Services
+[2027-01-02 01:06:38 IST] --------------------------------------------------
+[2027-01-02 01:06:38 IST] Early on, I walked into a VP review asking for 2 sprints to 'clean up messy legacy auth'—and got turned down in 30 seconds.
+The next month I reframed the exact same fix around a 3-week enterprise onboarding delay, and it got approved on the spot:
+
+→ Swap 'refactor legacy auth' for 'cut enterprise SSO onboarding time from 3 weeks to 2 days.'
+→ Frame database upgrades around compliance readiness and checkout SLA protection.
+→ Ask for an ongoing 20% engineering health allocation rather than a full feature freeze.
+→ Report measurable before-and-after cycle-time wins after cleanup sprints.
+
+Useful benchmark if you're interviewing or shipping with stacks like Infosys, Cognizant, Tata Consultancy Services.
+
+How do you translate engineering debt into executive business outcomes?
+
+#Communication #Infosys #Cognizant
+[2027-01-02 01:06:38 IST] --------------------------------------------------
+[2027-01-02 01:06:38 IST] Skipping run: last post was 1.1h ago (2027-01-01 23:58 IST). Cooldown is 1.25h to prevent self-cannibalization.

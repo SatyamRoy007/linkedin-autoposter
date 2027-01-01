@@ -2337,3 +2337,23 @@ What 'boring' piece of tech has never let your team down?
 [2027-01-01 17:11:27 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
 [2027-01-01 17:11:28 IST] Uploaded 4:5 infographic image asset: urn:li:digitalmediaAsset:D4D22AQGD88hjJy8uAg
 [2027-01-01 17:11:29 IST] ✅ Post successfully published live on LinkedIn! (Format: IMAGE_4x5)
+[2027-01-01 23:58:15 IST] ============================================================
+[2027-01-01 23:58:15 IST] Target Post ID: post_s3_052 | Day 52 | Slot 3: 6-Slide PDF Carousel (05:33 PM IST - Old Slot)
+[2027-01-01 23:58:15 IST] Author Profile: urn:li:person:uqUMMW_vWb (Akhil Roy)
+[2027-01-01 23:58:15 IST] Topic: Short-Term vs Long-Term Memory in AI Assistants
+[2027-01-01 23:58:15 IST] Tagged Companies: Anthropic, Scale AI, OpenAI
+[2027-01-01 23:58:15 IST] --------------------------------------------------
+[2027-01-01 23:58:15 IST] Stuffing 40 turns of raw chat history into every API call tripled our latency and tanked recall.
+Structuring agent memory like an OS fixed both:
+
+Walk through the 6-slide playbook below — Slide 3 is where most production setups fail.
+
+Useful benchmark if you're interviewing or shipping with stacks like Anthropic, Scale AI, OpenAI.
+
+How are you managing multi-turn context without blowing token limits?
+
+#AIAgents #Anthropic #ScaleAI
+[2027-01-01 23:58:15 IST] --------------------------------------------------
+[2027-01-01 23:58:15 IST] Publishing to LinkedIn as urn:li:person:uqUMMW_vWb...
+[2027-01-01 23:58:19 IST] Uploaded & verified AVAILABLE 6-slide PDF carousel: urn:li:document:D4D10AQFEim9xLcEi4g
+[2027-01-01 23:58:19 IST] ✅ Post successfully published live on LinkedIn! (Format: PDF_CAROUSEL)

@@ -889,5 +889,19 @@
     ],
     "media_format": "IMAGE_4x5",
     "response": "{\"id\":\"urn:li:share:7544729508147359746\"}"
+  },
+  {
+    "id": "post_s3_052",
+    "published_at": "2027-01-01T23:58:19.917382+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Short-Term vs Long-Term Memory in AI Assistants",
+    "slot": "Slot 3: 6-Slide PDF Carousel (05:33 PM IST - Old Slot)",
+    "tagged_companies": [
+      "Anthropic",
+      "Scale AI",
+      "OpenAI"
+    ],
+    "media_format": "PDF_CAROUSEL",
+    "response": "{\"id\": \"urn:li:ugcPost:7544831893406572545\"}"
   }
 ]

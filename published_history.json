@@ -875,5 +875,19 @@
     ],
     "media_format": "PDF_CAROUSEL",
     "response": "{\"id\": \"urn:li:ugcPost:7544487480151162880\"}"
+  },
+  {
+    "id": "post_s2_052",
+    "published_at": "2027-01-01T17:11:29.425374+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Why Senior Engineers Choose Boring, Battle-Tested Tech",
+    "slot": "Slot 2: 4:5 Story Playbook (04:07 PM IST - Peak Slot)",
+    "tagged_companies": [
+      "Stripe",
+      "Google",
+      "Microsoft"
+    ],
+    "media_format": "IMAGE_4x5",
+    "response": "{\"id\":\"urn:li:share:7544729508147359746\"}"
   }
 ]

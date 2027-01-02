@@ -903,5 +903,19 @@
     ],
     "media_format": "PDF_CAROUSEL",
     "response": "{\"id\": \"urn:li:ugcPost:7544831893406572545\"}"
+  },
+  {
+    "id": "post_s4_052",
+    "published_at": "2027-01-02T16:13:08.641238+05:30",
+    "target": "urn:li:person:uqUMMW_vWb",
+    "topic": "Pitching Technical Debt Fixes So Non-Tech Leaders Say Yes",
+    "slot": "Slot 4: 4:5 Story Playbook (11:37 PM IST - Peak Slot)",
+    "tagged_companies": [
+      "Infosys",
+      "Cognizant",
+      "Tata Consultancy Services"
+    ],
+    "media_format": "IMAGE_4x5",
+    "response": "{\"id\":\"urn:li:share:7545077212962504704\"}"
   }
 ]
